@@ -1,13 +1,41 @@
 {
-  "fetchedAt": "2026-11-27T19:45:03Z",
+  "fetchedAt": "2026-11-28T18:36:47Z",
   "itemCount": 36,
   "items": [
+    {
+      "title": "EEG biomarkers for neurodegenerative diseases: Machine learning applications and clinical trial insights.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43068241/",
+      "date": "2026-12-01",
+      "source": "NeuroImage",
+      "filter": "neuroimaging"
+    },
     {
       "title": "An updated open-source, large dataset of T1-weighted stroke brain MRIs and lesion segmentation masks",
       "url": "https://www.medrxiv.org/content/10.64898/2026.11.25.26369004v1?rss=1",
       "date": null,
       "source": "medRxiv neurology",
       "filter": "neurology"
+    },
+    {
+      "title": "Impact of prenatal cannabis exposure on infant fMRI odor-task activation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43105856/",
+      "date": "2026-12-01",
+      "source": "NeuroImage",
+      "filter": "neuroimaging"
+    },
+    {
+      "title": "Differential associations of contralesional and ipsilesional brain functional connectivity with lower-limb impairment after stroke.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43041289/",
+      "date": "2026-12-01",
+      "source": "NeuroImage",
+      "filter": "neuroimaging"
+    },
+    {
+      "title": "Resolving the neural processes involved in affective self-other distinction - an fMRI study",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.17.764825v1?rss=1",
+      "date": null,
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
     },
     {
       "title": "Altered Auditory Network Differentiation in Multiple Sclerosis: A BROAD-NESS MEG Study",
@@ -52,57 +80,64 @@
       "filter": "neurology"
     },
     {
-      "title": "PICALM deficiency exacerbates amyloid pathology in murine and nematode Alzheimers disease models",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768482v1?rss=1",
+      "title": "Active L2 immersion is associated with glymphatic-related MRI markers in healthy young adults: A cross-sectional multimodal study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43068319/",
+      "date": "2026-12-01",
+      "source": "NeuroImage",
+      "filter": "neuroimaging"
+    },
+    {
+      "title": "Persistent repetition of brain networks in robust Lesion Network Mapping: A reply to Cui et al",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.17.767082v1?rss=1",
       "date": null,
       "source": "bioRxiv neuroscience",
       "filter": "nih"
     },
     {
-      "title": "Aiolos is specifically altered in schizophrenia, is expressed in hippocampal neurons and regulates structural synaptic plasticity through complement-mediated mechanisms",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.11.22.768424v1?rss=1",
+      "title": "Frontal Cortical Hemodynamic Responses and Inter-Brain Synchrony During Naturalistic Co-Viewing of Differing Movie Types",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.17.767060v1?rss=1",
       "date": null,
       "source": "bioRxiv neuroscience",
       "filter": "nih"
     },
     {
-      "title": "Optogenetic Kindling Model Reveals Functional Synaptopathy as a Driver of Temporal Lobe Epilepsy and Associated Comorbidities",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.11.22.768446v1?rss=1",
+      "title": "Distinct polyamine metabolic signatures underlie differential sensitivity of hippocampal CA1 and CA2 regions to NMDA-induced excitotoxicity",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.20.768153v1?rss=1",
       "date": null,
       "source": "bioRxiv neuroscience",
       "filter": "nih"
     },
     {
-      "title": "Paternal transmission of the APPPS1 transgene is associated with increased amyloid pathology and a small Thy1.2-APP methylation difference",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.11.22.768387v1?rss=1",
+      "title": "Lesion network mapping of depressive rumination identifies candidate brain stimulation targets",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768538v1?rss=1",
       "date": null,
       "source": "bioRxiv neuroscience",
       "filter": "nih"
     },
     {
-      "title": "Evidence supporting resting-state power spectrum exponent as a non-invasive measure of neural-circuit excitation:inhibition balance in children with and without autism",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.767072v1?rss=1",
+      "title": "Plume Events: Rapid and Local Increases in Blood-Brain Barrier Permeability Tuned to Behavior, Predicted by Endothelial Calcium Events and Driven by Histaminergic Axons",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.10.765662v1?rss=1",
       "date": null,
       "source": "bioRxiv neuroscience",
       "filter": "nih"
     },
     {
-      "title": "Dynamic Weight Signatures as a Novel Biomarker of Motor Dysfunction in Mouse Models",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768678v1?rss=1",
+      "title": "Ketamine reverses chronic corticosterone-induced changes in dendritic spine morphology in hippocampal but not cortical neurons in vitro",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769436v1?rss=1",
       "date": null,
       "source": "bioRxiv neuroscience",
       "filter": "nih"
     },
     {
-      "title": "Behaviorally driven increased glutamatergic activity from lateral entorhinal cortex to hippocampus supports object and spatial memory recall",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.11.11.765712v1?rss=1",
+      "title": "Genetic Influence on the Sleep EEG is Distributed Across Multiple Traits",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769206v1?rss=1",
       "date": null,
       "source": "bioRxiv neuroscience",
       "filter": "nih"
     },
     {
-      "title": "Cross-Stream Self-Supervised Learning Inspired by Feature-Biased Visual Processing in the Brain",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.11.09.765087v1?rss=1",
+      "title": "Transcriptomic profiling of Parkinsons disease patient-derived midbrain organoids reveals selective vulnerability of ALDH1A1+ dopamine neurons",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768594v1?rss=1",
       "date": null,
       "source": "bioRxiv neuroscience",
       "filter": "nih"
@@ -185,71 +220,36 @@
       "filter": "neurology"
     },
     {
-      "title": "Quantal release through the fusion pore",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768746v1?rss=1",
+      "title": "Tissue correction strategies for 1H-MRS and their effects on age-dependent metabolite alterations",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.20.767915v1?rss=1",
       "date": null,
       "source": "bioRxiv neuroscience",
       "filter": "nih"
     },
     {
-      "title": "Social Behavior in Mice Relies on a Capacity to Phosphorylate the Serotonin Transporter",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768675v1?rss=1",
+      "title": "Remodeling of Trigeminal Neuron Subtypes in Chronic Orofacial Pain",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.10.763722v1?rss=1",
       "date": null,
       "source": "bioRxiv neuroscience",
       "filter": "nih"
     },
     {
-      "title": "A signature of deep credit assignment in the human Orbitofrontal cortex",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.11.20.767874v1?rss=1",
+      "title": "Microglia regulate early postnatal development of corticolimbic GABAergic synapses and anxiety-related behavior",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768483v1?rss=1",
       "date": null,
       "source": "bioRxiv neuroscience",
       "filter": "nih"
     },
     {
-      "title": "The ear receives only weak parametric information about saccade directions",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768848v1?rss=1",
+      "title": "Optogenetic serotonin transmission in the prefrontal cortex is restrained by activity-upregulated voltage-gated potassium channels",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768547v1?rss=1",
       "date": null,
       "source": "bioRxiv neuroscience",
       "filter": "nih"
     },
     {
-      "title": "Dissociation of Reward Incentive and Motivational Drive by Distinct Neural Circuits in Mice",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.11.21.768340v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "Learning human-robot collaboration reshapes biological motor coordination",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.11.11.765896v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "Gaze and Pupil Patterns in ADHD and ASD during Naturalistic Viewing",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768639v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "Expression of human-specific SRGAP2C increases representational capacity in mice",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768640v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "Resource-State Modulation of Prefrontal Value Processing during Earning-Spending Decision Making",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.11.22.768454v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "Top-down prefrontal connectivity accompanies perceptual breakthrough after interocular suppression",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.11.12.765589v1?rss=1",
+      "title": "Visual information asymmetry shapes leadership, gaze, and interaction control strategies in joint object manipulation",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.18.767522v1?rss=1",
       "date": null,
       "source": "bioRxiv neuroscience",
       "filter": "nih"
