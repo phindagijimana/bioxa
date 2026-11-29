@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-28T18:36:47Z",
+  "fetchedAt": "2026-11-29T18:57:38Z",
   "itemCount": 36,
   "items": [
     {
@@ -19,13 +19,6 @@
     {
       "title": "Impact of prenatal cannabis exposure on infant fMRI odor-task activation.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43105856/",
-      "date": "2026-12-01",
-      "source": "NeuroImage",
-      "filter": "neuroimaging"
-    },
-    {
-      "title": "Differential associations of contralesional and ipsilesional brain functional connectivity with lower-limb impairment after stroke.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43041289/",
       "date": "2026-12-01",
       "source": "NeuroImage",
       "filter": "neuroimaging"
@@ -87,6 +80,48 @@
       "filter": "neuroimaging"
     },
     {
+      "title": "Do EEG models fit users or actions? Zero-calibration BCI and limits of cross-user transfer",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.27.765080v1?rss=1",
+      "date": null,
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
+    },
+    {
+      "title": "Spatiotemporal dynamics of pulvinar-cortical coupling during human seizures with implications for neuromodulation",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769822v1?rss=1",
+      "date": null,
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
+    },
+    {
+      "title": "Oxygen-enhanced photoacoustic tomography of cerebral hemodynamics in the aging mouse brain, validated against microvascular and microglial histology",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769830v1?rss=1",
+      "date": null,
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
+    },
+    {
+      "title": "Neuronal Dysfunction and Isotretinoin-Mediated Modulation in Patient-Derived iPSC Models of Smith Magenis Syndrome: Parallels with Sustained Clinical Improvement in a Patient",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769862v1?rss=1",
+      "date": null,
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
+    },
+    {
+      "title": "Genetic Susceptibility to Hypertension Drives Brain Region-Specific Cellular Stress, Autophagic Failure, and Apoptosis in Sabra Rats",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.21.768333v1?rss=1",
+      "date": null,
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
+    },
+    {
+      "title": "Sex-divergent sleep-wake network dysfunction after traumatic brain injury despite comparable tissue and neuronal loss",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.20.768185v1?rss=1",
+      "date": null,
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
+    },
+    {
       "title": "Persistent repetition of brain networks in robust Lesion Network Mapping: A reply to Cui et al",
       "url": "https://www.biorxiv.org/content/10.64898/2026.11.17.767082v1?rss=1",
       "date": null,
@@ -124,20 +159,6 @@
     {
       "title": "Ketamine reverses chronic corticosterone-induced changes in dendritic spine morphology in hippocampal but not cortical neurons in vitro",
       "url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769436v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "Genetic Influence on the Sleep EEG is Distributed Across Multiple Traits",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769206v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "Transcriptomic profiling of Parkinsons disease patient-derived midbrain organoids reveals selective vulnerability of ALDH1A1+ dopamine neurons",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768594v1?rss=1",
       "date": null,
       "source": "bioRxiv neuroscience",
       "filter": "nih"
@@ -220,36 +241,15 @@
       "filter": "neurology"
     },
     {
-      "title": "Tissue correction strategies for 1H-MRS and their effects on age-dependent metabolite alterations",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.11.20.767915v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
+      "title": "Output-only modal analysis of prefrontal fNIRS during cognitive task performance: a reproducible frequency shift.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43107220/",
+      "date": "2026-12-01",
+      "source": "NeuroImage",
+      "filter": "neuroimaging"
     },
     {
-      "title": "Remodeling of Trigeminal Neuron Subtypes in Chronic Orofacial Pain",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.11.10.763722v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "Microglia regulate early postnatal development of corticolimbic GABAergic synapses and anxiety-related behavior",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768483v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "Optogenetic serotonin transmission in the prefrontal cortex is restrained by activity-upregulated voltage-gated potassium channels",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768547v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "Visual information asymmetry shapes leadership, gaze, and interaction control strategies in joint object manipulation",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.11.18.767522v1?rss=1",
+      "title": "Hemodynamic responses measured with fNIRS scale with transcranial direct current stimulation intensity up to 6 mA",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.27.767075v1?rss=1",
       "date": null,
       "source": "bioRxiv neuroscience",
       "filter": "nih"
