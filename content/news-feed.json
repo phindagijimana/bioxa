@@ -1,7 +1,14 @@
 {
-  "fetchedAt": "2026-11-30T23:51:15Z",
+  "fetchedAt": "2026-12-02T08:23:27Z",
   "itemCount": 36,
   "items": [
+    {
+      "title": "Deep-Learning Sleep Staging of Whole-Night EEG-fMRI Data Achieves Human-Level Agreement and Aligns With MRI-Defined Brain States",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768884v1?rss=1",
+      "date": null,
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
+    },
     {
       "title": "An updated open-source, large dataset of T1-weighted stroke brain MRIs and lesion segmentation masks",
       "url": "https://www.medrxiv.org/content/10.64898/2026.11.25.26369004v1?rss=1",
@@ -10,8 +17,15 @@
       "filter": "neurology"
     },
     {
-      "title": "A multiscale state space for regional BOLD activity on the structural connectome: application to concurrent TMS-fMRI",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.11.27.768421v1?rss=1",
+      "title": "Assisting the Radiologist: Lateralizing MRI Negative Temporal Lobe Epilepsy Using Deep Learning",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.11.28.26368855v1?rss=1",
+      "date": null,
+      "source": "medRxiv neurology",
+      "filter": "neurology"
+    },
+    {
+      "title": "When the site predicts the diagnosis: evaluation, bridging and within-site training for multi-site neuroimaging classifiers",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770434v1?rss=1",
       "date": null,
       "source": "bioRxiv neuroscience",
       "filter": "nih"
@@ -24,74 +38,81 @@
       "filter": "neurology"
     },
     {
-      "title": "Integrating Plasma Brain-Derived pTau217, White Matter Hyperintensity and Hippocampal Volumes as Optimized Prognostic Markers for Cognitive Decline in an Asian Cohort with High Cerebrovascular Disease Burden",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.11.23.26368742v1?rss=1",
-      "date": null,
-      "source": "medRxiv neurology",
-      "filter": "neurology"
+      "title": "Multi-compartmental profiling reveals an activated immune T-cell signature in pediatric brain tumors.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43116568/",
+      "date": "2026-12-01",
+      "source": "Neuro-Oncology",
+      "filter": "neuro-oncology"
     },
     {
-      "title": "APOE ϵ4 Effects on Cognitive Decline and Progression to Dementia are Sequentially Mediated through Plasma P-tau217 and Hippocampal Atrophy in an Asian Cohort",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.11.22.26368713v1?rss=1",
-      "date": null,
-      "source": "medRxiv neurology",
-      "filter": "neurology"
-    },
-    {
-      "title": "Automated Classification of Clinical EEG Reports as Normal or Pathological Using Natural Language Processing: A Multi-Centre Study",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.11.23.26368771v1?rss=1",
-      "date": null,
-      "source": "medRxiv neurology",
-      "filter": "neurology"
-    },
-    {
-      "title": "Hypothesis-Driven Thalamic Stereo-EEG Informs Surgical Therapy for Drug-Resistant Epilepsy: Outcomes in 117 Consecutive Patients",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.11.23.26368733v1?rss=1",
-      "date": null,
-      "source": "medRxiv neurology",
-      "filter": "neurology"
-    },
-    {
-      "title": "Disease-specific versus symptom-specific neuroimaging phenotypes across Alzheimer's Disease, Parkinson's Disease, and Small Vessel Disease",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.11.16.26368132v1?rss=1",
-      "date": null,
-      "source": "medRxiv neurology",
-      "filter": "neurology"
-    },
-    {
-      "title": "A behavioral, pupillometry and EEG dataset from rats performing an auditory-visual attentional set-shifting task",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769918v1?rss=1",
+      "title": "From Recoverability to Fidelity: Structured Visual Evidence Modeling for EEG Image Reconstruction",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769109v1?rss=1",
       "date": null,
       "source": "bioRxiv neuroscience",
       "filter": "nih"
     },
     {
-      "title": "Body-to-brain signaling architecture revealed by X-ray-based trigeminal projectome reconstruction",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769754v1?rss=1",
+      "title": "Dense core vesicles map neuropeptide signaling across the fly brain-and-cord",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770294v1?rss=1",
       "date": null,
       "source": "bioRxiv neuroscience",
       "filter": "nih"
     },
     {
-      "title": "Novelty Reveals Functionally Distinct Hippocampal Inhibitory Populations",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769766v1?rss=1",
+      "title": "Multimodal characterization of sensorimotor peripheral neuropathy in a preclinical mouse model of SCA3",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770304v1?rss=1",
       "date": null,
       "source": "bioRxiv neuroscience",
       "filter": "nih"
     },
     {
-      "title": "Decoding Genetic and Environmental Influences on Brain Areas through Multilayer Connectomics",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769848v1?rss=1",
+      "title": "Hippocampal spatial representations during evasion of a mobile predatory threat",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770340v1?rss=1",
       "date": null,
       "source": "bioRxiv neuroscience",
       "filter": "nih"
     },
     {
-      "title": "Astrocyte mitochondrial dysfunction and maladaptive lactate supply in multiple sclerosis",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.768835v1?rss=1",
+      "title": "Phenotype-linked physiological drift during brain scanning reorganizes the connectome and distorts brain-wide association studies",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770240v1?rss=1",
       "date": null,
       "source": "bioRxiv neuroscience",
       "filter": "nih"
+    },
+    {
+      "title": "The prevalence of Tuberous sclerosis deduced from disease-causing TSC1 and TSC2 variants in the general population",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.11.26.26369110v1?rss=1",
+      "date": null,
+      "source": "medRxiv neurology",
+      "filter": "neurology"
+    },
+    {
+      "title": "Beyond Learned Nonuse: Structural Connectivity Within Attentional and Premotor Networks Predicts Paretic Arm Use Post-stroke",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.11.22.26368712v1?rss=1",
+      "date": null,
+      "source": "medRxiv neurology",
+      "filter": "neurology"
+    },
+    {
+      "title": "A retrospective EEG analysis for quantitative markers of poor neurological outcome post subarachnoid hemorrhage",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.11.29.26369206v1?rss=1",
+      "date": null,
+      "source": "medRxiv neurology",
+      "filter": "neurology"
+    },
+    {
+      "title": "Real-time Detection of Blast Overpressure Effects on Human Brain Function Using Portable Electroencephalography",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.11.25.26369003v1?rss=1",
+      "date": null,
+      "source": "medRxiv neurology",
+      "filter": "neurology"
+    },
+    {
+      "title": "Associations of tau, amyloid-β, α-synuclein and TDP-43 pathologies with cholinergic basal forebrain atrophy in Alzheimer's and Lewy body disease",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.11.29.26369228v1?rss=1",
+      "date": null,
+      "source": "medRxiv neurology",
+      "filter": "neurology"
     },
     {
       "title": "Provider attitudes toward precision medicine for brain arteriovenous malformations: a survey study",
@@ -136,120 +157,99 @@
       "filter": "neurology"
     },
     {
-      "title": "Ecological characterisation of frequency-domain local field potential biomarkers in essential tremor.",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.11.25.26368820v1?rss=1",
-      "date": null,
-      "source": "medRxiv neurology",
-      "filter": "neurology"
-    },
-    {
-      "title": "Nigral volume as a marker for Lewy body copathology in Alzheimer's disease",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.11.23.26368759v1?rss=1",
-      "date": null,
-      "source": "medRxiv neurology",
-      "filter": "neurology"
-    },
-    {
-      "title": "Chronic pain and cognitive performance in dementia caregivers: Insights from the STELLA and DETECT-AD studies",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.11.24.26368703v1?rss=1",
-      "date": null,
-      "source": "medRxiv neurology",
-      "filter": "neurology"
-    },
-    {
-      "title": "At-home ankle and wrist accelerometry and machine learning capture motor impairment and disease progression in ataxia-telangiectasia",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.11.21.26368661v1?rss=1",
-      "date": null,
-      "source": "medRxiv neurology",
-      "filter": "neurology"
-    },
-    {
-      "title": "Plasma proteomic markers of cognitive and brain aging in a multi-ethnic cohort",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.11.22.26368682v1?rss=1",
-      "date": null,
-      "source": "medRxiv neurology",
-      "filter": "neurology"
-    },
-    {
-      "title": "Allele-specific paired CRISPR excision of C1QTNF5 restores RPE function in Late-Onset Retinal Degeneration",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769646v1?rss=1",
+      "title": "Reappraising highly arousing negative content recruits the ventromedial prefrontal cortex in older adults",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768795v1?rss=1",
       "date": null,
       "source": "bioRxiv neuroscience",
       "filter": "nih"
     },
     {
-      "title": "Causal inference from noisy partial observations of linear stochastic systems via observable subspace inclusion",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769606v1?rss=1",
+      "title": "Spatial updating and cue combination under simulated central visual field loss in virtual reality",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769221v1?rss=1",
       "date": null,
       "source": "bioRxiv neuroscience",
       "filter": "nih"
     },
     {
-      "title": "Engram neurons retain a causal role in memory retrieval for up to one year",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769755v1?rss=1",
+      "title": "Subthalamic nucleus activity and its pallidal and nigral outputs shape motor control",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769089v1?rss=1",
       "date": null,
       "source": "bioRxiv neuroscience",
       "filter": "nih"
     },
     {
-      "title": "Firing Rate Homeostasis Supports Spike-based Learning Through Irregular Spiking",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769925v1?rss=1",
+      "title": "Enhancement of cone signal transmission during synaptic remodeling in rd10 mice",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770299v1?rss=1",
       "date": null,
       "source": "bioRxiv neuroscience",
       "filter": "nih"
     },
     {
-      "title": "Event-based machine-learned reduction of biophysically detailed neuron models",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769855v1?rss=1",
+      "title": "Distinct Neural Dynamics in Emotional Memory Encoding Between Insomnia and Healthy Sleepers",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770388v1?rss=1",
       "date": null,
       "source": "bioRxiv neuroscience",
       "filter": "nih"
     },
     {
-      "title": "Impaired Proteostasis and 4-phenylbutyrate-based Restoration in GABRG2 Associated Epileptic Encephalopathy",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769286v1?rss=1",
+      "title": "Temporal dynamics of the competition between scene and people valence during complex social scene judgments",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770479v1?rss=1",
       "date": null,
       "source": "bioRxiv neuroscience",
       "filter": "nih"
     },
     {
-      "title": "Mitigating Mustard Vesicant-Induced Corneal Injury via Topical Oxygen Emulsion: Targeting Hypoxia, Mitochondrial Dysfunction and Inflammation",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.11.27.768408v1?rss=1",
+      "title": "Amplitude-Modulated AC Stimulation Enhances Entrainment at the Envelope Frequency in Cerebellar Nuclear and Motor Thalamic Neurons",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770176v1?rss=1",
       "date": null,
       "source": "bioRxiv neuroscience",
       "filter": "nih"
     },
     {
-      "title": "Breathing interoception of the anterior cingulate cortex in common marmosets",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768718v1?rss=1",
+      "title": "Neuronal IP3 receptor signaling shapes lifespan by remodeling chromatin and transcriptional programs in Drosophila",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770273v1?rss=1",
       "date": null,
       "source": "bioRxiv neuroscience",
       "filter": "nih"
     },
     {
-      "title": "Sex- and Cell Type-Specific Mitochondrial Drug Responses in Patient-Derived Models of Sporadic Alzheimers Disease",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.11.19.767925v1?rss=1",
+      "title": "Sex-Dependent Temporal Suppression of Accumbal Dopamine Release During Fentanyl Withdrawal",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768992v1?rss=1",
       "date": null,
       "source": "bioRxiv neuroscience",
       "filter": "nih"
     },
     {
-      "title": "Deep mutational scanning reveals a shared glycine packing constraint underlying amyloid fibril formation",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769127v1?rss=1",
+      "title": "Critical neural dynamics links neural scale invariance to Webers law and predicts its breakdown in humans",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770305v1?rss=1",
       "date": null,
       "source": "bioRxiv neuroscience",
       "filter": "nih"
     },
     {
-      "title": "Investigating the composition of motor volleys directed to the hand through microneurography during transcranial magnetic stimulation of the motor cortex",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.11.22.768460v1?rss=1",
+      "title": "How humans learn the energetic costs of new environments to guide walking decisions",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770310v1?rss=1",
       "date": null,
       "source": "bioRxiv neuroscience",
       "filter": "nih"
     },
     {
-      "title": "A mesoscale cortical lattice",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768659v1?rss=1",
+      "title": "ARC binding to synaptic proteins is dispensable for canonical plasticity but required for learning-induced plasticity and memory",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770235v1?rss=1",
+      "date": null,
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
+    },
+    {
+      "title": "Simulated low vision disrupts geometry-dependent contact-point selection during grasping",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.769076v1?rss=1",
+      "date": null,
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
+    },
+    {
+      "title": "A Candidate Trajectory-Atypicality Marker of Concurrent Cognitive Change in Alzheimers Disease from a Spatio-Temporal Graph Attention Network",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769046v1?rss=1",
       "date": null,
       "source": "bioRxiv neuroscience",
       "filter": "nih"
