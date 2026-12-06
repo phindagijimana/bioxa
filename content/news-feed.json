@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T19:01:10Z",
+  "fetchedAt": "2026-12-06T18:59:05Z",
   "itemCount": 36,
   "items": [
     {
@@ -17,6 +17,13 @@
       "filter": "nih"
     },
     {
+      "title": "Amyloid PET Status Defined by Clinical Read versus Centiloid Quantitation: Discordance as an Indicator of Emergent Pathology",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.03.26369594v1?rss=1",
+      "date": null,
+      "source": "medRxiv neurology",
+      "filter": "neurology"
+    },
+    {
       "title": "Differential microglial involvement in grey and white matter in frontotemporal dementia: PET, blood, clinical, and post mortem correlates",
       "url": "https://www.medrxiv.org/content/10.64898/2026.12.02.26369483v1?rss=1",
       "date": null,
@@ -31,11 +38,11 @@
       "filter": "neurology"
     },
     {
-      "title": "Altered Auditory Network Differentiation in Multiple Sclerosis: A BROAD-NESS MEG Study",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.11.25.26368990v1?rss=1",
-      "date": null,
-      "source": "medRxiv neurology",
-      "filter": "neurology"
+      "title": "Decoding molecular and cellular underpinnings of macroscopic spatial brain phenotypes with ZOOM.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139919/",
+      "date": "2026-12-01",
+      "source": "Nature Methods",
+      "filter": "nature"
     },
     {
       "title": "Activation of peri-hippocampal mast cells induces microglial phagocytosis of oligodendrocytes with effects on schizophrenia-relevant outcomes",
@@ -71,6 +78,27 @@
       "date": null,
       "source": "bioRxiv neuroscience",
       "filter": "nih"
+    },
+    {
+      "title": "Motor Extinction After Stroke: Bimanual Testing Unmasks Right-Hemisphere Motor Deficits",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.03.26369626v1?rss=1",
+      "date": null,
+      "source": "medRxiv neurology",
+      "filter": "neurology"
+    },
+    {
+      "title": "Accelerated biological ageing precedes epilepsy: a multi-omics cohort study in UK Biobank and All of Us",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.03.26369315v1?rss=1",
+      "date": null,
+      "source": "medRxiv neurology",
+      "filter": "neurology"
+    },
+    {
+      "title": "Functional outcomes in STXBP1-related disorder correlate with EEG spectral features",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.02.26369426v1?rss=1",
+      "date": null,
+      "source": "medRxiv neurology",
+      "filter": "neurology"
     },
     {
       "title": "Physiological Factors and Agreement Between Plasma Alzheimer Disease Biomarker Assays: A Within-Sample Comparison Across Six Platforms",
@@ -129,46 +157,46 @@
       "filter": "neurology"
     },
     {
-      "title": "Predicting pediatric stroke outcomes using adult lesion-symptom models",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.11.25.26368989v1?rss=1",
+      "title": "Event2Flow: scalable imaging of peripheral and cerebral hemodynamics with event-based vision sensors.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139921/",
+      "date": "2026-12-01",
+      "source": "Nature Methods",
+      "filter": "nature"
+    },
+    {
+      "title": "Multiplexed pan-soluble ligandome assaying via OASIS.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139920/",
+      "date": "2026-12-01",
+      "source": "Nature Methods",
+      "filter": "nature"
+    },
+    {
+      "title": "A foundation model with applications in super-resolution STED microscopy.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43126977/",
+      "date": "2026-12-01",
+      "source": "Nature Methods",
+      "filter": "nature"
+    },
+    {
+      "title": "A Longitudinal Comparison of Human iPSC-derived Motor Neurons Against Embryonic and Fetal Neurogenesis Reveals Uneven Transcriptomic Fidelity",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771248v1?rss=1",
       "date": null,
-      "source": "medRxiv neurology",
-      "filter": "neurology"
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
     },
     {
-      "title": "Effects of age and lesion characteristics on chronic outcomes after childhood stroke: a large-scale study of 469 childhood stroke survivors",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.11.25.26368974v1?rss=1",
+      "title": "The AUG spanning the 5' UGGAA repeat boundary drives pentapeptide repeat protein synthesis in SCA31",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770672v1?rss=1",
       "date": null,
-      "source": "medRxiv neurology",
-      "filter": "neurology"
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
     },
     {
-      "title": "Apathy in Mild Behavioral Impairment: Associations With Cortical Thickness and Grey Matter Volume.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43140365/",
-      "date": "2026-12-01",
-      "source": "Human Brain Mapping",
-      "filter": "neuroimaging"
-    },
-    {
-      "title": "Mapping Central Nervous Insulin Action Using Multi-Voxel Pattern Analysis of Resting-State Functional Connectivity Networks in Humans.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43140361/",
-      "date": "2026-12-01",
-      "source": "Human Brain Mapping",
-      "filter": "neuroimaging"
-    },
-    {
-      "title": "Compensatory Striatal Dopamine Release in Response to Set-Shift Relates to Abnormal Network Hemodynamics in Early Parkinson's Disease.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43137476/",
-      "date": "2026-12-01",
-      "source": "Human Brain Mapping",
-      "filter": "neuroimaging"
-    },
-    {
-      "title": "Dynamic Network Reconfigurations During Task Engagement Following Resting State in Adolescent Onset Schizophrenia.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43134119/",
-      "date": "2026-12-01",
-      "source": "Human Brain Mapping",
-      "filter": "neuroimaging"
+      "title": "Susceptibility of human valence judgment to model-guided, near-indiscriminable visual perturbation",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771462v1?rss=1",
+      "date": null,
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
     },
     {
       "title": "Ancient transposable element insertions supplied homeobox transcription factor binding sites for telencephalon development.",
@@ -225,47 +253,12 @@
       "date": null,
       "source": "bioRxiv neuroscience",
       "filter": "nih"
-    },
-    {
-      "title": "Motor-unit organization of the pelvic organs during voiding",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770951v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "Circling behavior and dopaminergic neurodegeneration in the Tshr-hyt mouse: an advantageous model for Parkinsons disease research",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.768667v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "A dendritic, biophysical substrate for gamma-generating circuitry to control the gain of layer 5 pyramidal neurons",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770851v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "Human vagus nerve stimulation locked to sleep slow oscillations improves memory",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769271v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
     }
   ],
-  "authorItems": [
-    {
-      "title": "MRI derived hippocampal asymmetry identifies hippocampal sclerosis in epilepsy surgical specimens.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42676852/",
-      "date": "2026-01-01",
-      "journal": "Brain communications",
-      "source": "PubMed"
-    }
-  ],
+  "authorItems": [],
   "live": true,
   "errors": [
+    "RSS arXiv cs.CV: HTTP Error 403: Forbidden",
     "RSS arXiv q-bio.NC: HTTP Error 403: Forbidden"
   ]
 }
