@@ -1,45 +1,17 @@
 {
-  "fetchedAt": "2026-12-08T00:14:16Z",
+  "fetchedAt": "2026-12-08T22:09:51Z",
   "itemCount": 36,
   "items": [
     {
-      "title": "PCLSegNet: Anatomy-Aware Deep Learning Framework for MRI-based Pancreatic Cyst Segmentation and Size Assessment",
-      "url": "https://arxiv.org/abs/2611.15278",
-      "date": "2026-12-07",
-      "source": "arXiv cs.CV",
-      "filter": "methods"
-    },
-    {
-      "title": "Learning to See Locally and Align Clinically with Pathology Semantics for Radiology Report Generation",
-      "url": "https://arxiv.org/abs/2608.00279",
-      "date": "2026-12-07",
-      "source": "arXiv cs.CV",
-      "filter": "methods"
-    },
-    {
-      "title": "Assisting the Radiologist: Lateralizing MRI Negative Temporal Lobe Epilepsy Using Deep Learning",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.11.28.26368855v1?rss=1",
+      "title": "Reconstructing Millimeter-Resolved Cortical and Subcortical Neural Cascades from Simultaneous EEG-fMRI via Scale-Matched Latent Fusion",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771202v1?rss=1",
       "date": null,
-      "source": "medRxiv neurology",
-      "filter": "neurology"
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
     },
     {
-      "title": "Scaling Enables Generalist Brain MRI Foundation Models",
-      "url": "https://arxiv.org/abs/2612.07385",
-      "date": "2026-12-07",
-      "source": "arXiv cs.CV",
-      "filter": "methods"
-    },
-    {
-      "title": "A Scaling Study for fMRI Foundation Models",
-      "url": "https://arxiv.org/abs/2609.27232",
-      "date": "2026-12-07",
-      "source": "arXiv cs.LG",
-      "filter": "methods"
-    },
-    {
-      "title": "One lesion, two geographies: thinning and loss of folding map different subfields in hippocampal sclerosis",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.770997v1?rss=1",
+      "title": "From Electric Field to Ictal EEG: A Patient-Specific Network Model of Electroconvulsive Therapy Seizures",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771418v1?rss=1",
       "date": null,
       "source": "bioRxiv neuroscience",
       "filter": "nih"
@@ -66,198 +38,227 @@
       "filter": "neurology"
     },
     {
-      "title": "GRAFT: Graph-Propagated Transduction for Training-Free Cross-Domain Few-Shot Segmentation",
-      "url": "https://arxiv.org/abs/2612.06722",
-      "date": "2026-12-07",
-      "source": "arXiv cs.CV",
-      "filter": "methods"
+      "title": "The National Clinical Research Program: a new chapter for clinical research in Brazil.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43149731/",
+      "date": "2026-12-01",
+      "source": "Nature Medicine",
+      "filter": "nature"
     },
     {
-      "title": "Faster Mask-Aware Label Assignment for YOLO Instance Segmentation without Changing a Single Bit",
-      "url": "https://arxiv.org/abs/2612.06804",
-      "date": "2026-12-07",
-      "source": "arXiv cs.CV",
-      "filter": "methods"
+      "title": "Cadmium exposure induces Alzheimer's disease-associated pathology in human cerebral organoid-derived cultures",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771431v1?rss=1",
+      "date": null,
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
     },
     {
-      "title": "Prompts When You Need Them: Failure-Aware Prompting for Automatic Video Segmentation in the Wild",
-      "url": "https://arxiv.org/abs/2612.06839",
-      "date": "2026-12-07",
-      "source": "arXiv cs.CV",
-      "filter": "methods"
+      "title": "Comprehensive Characterization of the Brain Endothelial Cell Surface Proteome Identifies Putative Next Generation Brain Delivery Targets",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771231v1?rss=1",
+      "date": null,
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
     },
     {
-      "title": "Machine learning applications in breast cancer prediction using mammography",
-      "url": "https://arxiv.org/abs/2612.07152",
-      "date": "2026-12-07",
-      "source": "arXiv cs.CV",
-      "filter": "methods"
+      "title": "C-Terminally Truncated C19orf12 Drives Neurodegenerative Phenotypes and Apoptotic Signaling in Dominant MPAN Models",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.769660v1?rss=1",
+      "date": null,
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
     },
     {
-      "title": "VLPolypSeg: Video-Level Weakly Supervised Polyp Segmentation in Colonoscopy Videos",
-      "url": "https://arxiv.org/abs/2612.07183",
-      "date": "2026-12-07",
-      "source": "arXiv cs.CV",
-      "filter": "methods"
+      "title": "Large and Dense Networks Reduce the Performance of Multivariate Directed Functional Connectivity Estimates from EEG: A Simulation Study",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771301v1?rss=1",
+      "date": null,
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
     },
     {
-      "title": "Zero-Shot Brain-to-Image Retrieval",
-      "url": "https://arxiv.org/abs/2612.07192",
-      "date": "2026-12-07",
-      "source": "arXiv cs.CV",
-      "filter": "methods"
+      "title": "Activity-dependent glycine release from astrocytes controls hippocampal synaptic plasticity and spatial memory",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771379v1?rss=1",
+      "date": null,
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
     },
     {
-      "title": "SCI: Style Confounder Intervention for Cross-Domain Few-Shot Medical Image Segmentation",
-      "url": "https://arxiv.org/abs/2612.07234",
-      "date": "2026-12-07",
-      "source": "arXiv cs.CV",
-      "filter": "methods"
+      "title": "A Distributed Whole-Brain Signature Tracks Individual Differences in Emotion Regulation Success Across the Laboratory, Daily Life, and Adulthood",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771201v1?rss=1",
+      "date": null,
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
     },
     {
-      "title": "Crossover Sketching: Creating Child Sketches from the Strokes of Their Parents",
-      "url": "https://arxiv.org/abs/2612.07484",
-      "date": "2026-12-07",
-      "source": "arXiv cs.CV",
-      "filter": "methods"
+      "title": "Accelerating neuron reconstruction toward whole-brain light-microscopy connectomics",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771193v1?rss=1",
+      "date": null,
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
     },
     {
-      "title": "LExUS: LiDAR Outlier Exposure for 3D Unknown Segmentation in Autonomous Driving",
-      "url": "https://arxiv.org/abs/2612.07716",
-      "date": "2026-12-07",
-      "source": "arXiv cs.CV",
-      "filter": "methods"
+      "title": "Brain Structural Correlates of Social Isolation and Loneliness: A Dual-Cohort Study of 40,000 Individuals in the UK and Japan",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771273v1?rss=1",
+      "date": null,
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
     },
     {
-      "title": "PathoVERA: Learning and Using Visual Evidence for Generalizable Pathology Reasoning",
-      "url": "https://arxiv.org/abs/2612.07869",
-      "date": "2026-12-07",
-      "source": "arXiv cs.CV",
-      "filter": "methods"
+      "title": "Standardized Imaging-guided Contact Selection for Deep Brain Stimulation in Parkinson Disease: A Randomized Crossover Trial",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.05.26369730v1?rss=1",
+      "date": null,
+      "source": "medRxiv neurology",
+      "filter": "neurology"
     },
     {
-      "title": "An Ontology-Guided Chest CT Foundation Model with Large-Scale Radiology Report Supervision",
-      "url": "https://arxiv.org/abs/2612.07933",
-      "date": "2026-12-07",
-      "source": "arXiv cs.CV",
-      "filter": "methods"
+      "title": "Incremental Prognostic Value of Automated Quantitative EEG in Emergency Department Patients With Altered Consciousness",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.05.26369731v1?rss=1",
+      "date": null,
+      "source": "medRxiv neurology",
+      "filter": "neurology"
     },
     {
-      "title": "SpatialCell-JEPA: do pathology foundation-model cell embeddings already encode neighborhood context?",
-      "url": "https://arxiv.org/abs/2612.06501",
-      "date": "2026-12-07",
-      "source": "arXiv cs.CV",
-      "filter": "methods"
+      "title": "A multimodal case-control study characterizing the immune-brain axis in myalgic encephalomyelitis/chronic fatigue syndrome",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.06.26369760v1?rss=1",
+      "date": null,
+      "source": "medRxiv neurology",
+      "filter": "neurology"
     },
     {
-      "title": "Quantum machine learning for breast imaging: comparative benchmarks and resource estimates for amplitude encoding",
-      "url": "https://arxiv.org/abs/2612.06503",
-      "date": "2026-12-07",
-      "source": "arXiv cs.CV",
-      "filter": "methods"
+      "title": "Normobaric Hyperoxia Combined with Intravenous Thrombolysis in Patients with Acute Ischemic Stroke",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.07.26369812v1?rss=1",
+      "date": null,
+      "source": "medRxiv neurology",
+      "filter": "neurology"
     },
     {
-      "title": "Neural Parametric Connectome: An Anatomically Grounded Auto-Decoder for Diffusion MRI Signal",
-      "url": "https://arxiv.org/abs/2612.06669",
-      "date": "2026-12-07",
-      "source": "arXiv cs.CV",
-      "filter": "methods"
+      "title": "Brain Structural Phenotype-based Stratified Normative Modeling for Individualized Brain Assessment",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.06.26368707v1?rss=1",
+      "date": null,
+      "source": "medRxiv neurology",
+      "filter": "neurology"
     },
     {
-      "title": "Segment Anything in 2 Bits: Quantization-Aware Training for Promptable Segmentation",
-      "url": "https://arxiv.org/abs/2506.09782",
-      "date": "2026-12-07",
-      "source": "arXiv cs.CV",
-      "filter": "methods"
+      "title": "Motor Extinction After Stroke: Bimanual Testing Unmasks Right-Hemisphere Motor Deficits",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.03.26369626v1?rss=1",
+      "date": null,
+      "source": "medRxiv neurology",
+      "filter": "neurology"
     },
     {
-      "title": "MotionBits: Video Segmentation through Motion-Level Analysis of Rigid Bodies",
-      "url": "https://arxiv.org/abs/2603.06846",
-      "date": "2026-12-07",
-      "source": "arXiv cs.CV",
-      "filter": "methods"
+      "title": "Accelerated biological ageing precedes epilepsy: a multi-omics cohort study in UK Biobank and All of Us",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.03.26369315v1?rss=1",
+      "date": null,
+      "source": "medRxiv neurology",
+      "filter": "neurology"
     },
     {
-      "title": "$\\mu$Class: Object-aware Classification with Vision Foundation Models in Biomedical Imaging",
-      "url": "https://arxiv.org/abs/2603.19802",
-      "date": "2026-12-07",
-      "source": "arXiv cs.CV",
-      "filter": "methods"
+      "title": "Functional outcomes in STXBP1-related disorder correlate with EEG spectral features",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.02.26369426v1?rss=1",
+      "date": null,
+      "source": "medRxiv neurology",
+      "filter": "neurology"
     },
     {
-      "title": "SADe: Sparse-Atom Support Decontamination for Few-Shot Segmentation with Weak Support Annotations",
-      "url": "https://arxiv.org/abs/2607.24706",
-      "date": "2026-12-07",
-      "source": "arXiv cs.CV",
-      "filter": "methods"
+      "title": "Physiological Factors and Agreement Between Plasma Alzheimer Disease Biomarker Assays: A Within-Sample Comparison Across Six Platforms",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.01.26369435v1?rss=1",
+      "date": null,
+      "source": "medRxiv neurology",
+      "filter": "neurology"
     },
     {
-      "title": "MedSceneBench: Evaluating Clinical Issue Discovery in Full-Length Medical Drama Episodes",
-      "url": "https://arxiv.org/abs/2611.41591",
-      "date": "2026-12-07",
-      "source": "arXiv cs.CV",
-      "filter": "methods"
+      "title": "Clinical and functional evaluation of UNC79-related neurodevelopmental disorders",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.02.26368493v1?rss=1",
+      "date": null,
+      "source": "medRxiv neurology",
+      "filter": "neurology"
     },
     {
-      "title": "FlexICS: A Flexible Visual Prompting Framework for Training-Free In-Context Segmentation with DINOv3",
-      "url": "https://arxiv.org/abs/2612.01469",
-      "date": "2026-12-07",
-      "source": "arXiv cs.CV",
-      "filter": "methods"
+      "title": "The prevalence of Tuberous sclerosis deduced from disease-causing TSC1 and TSC2 variants in the general population",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.11.26.26369110v1?rss=1",
+      "date": null,
+      "source": "medRxiv neurology",
+      "filter": "neurology"
     },
     {
-      "title": "KnowinBrain-1.5: Building an Embodied Vision-Language Model through Supervision and Capability Integration",
-      "url": "https://arxiv.org/abs/2612.03702",
-      "date": "2026-12-07",
-      "source": "arXiv cs.CV",
-      "filter": "methods"
+      "title": "Beyond Learned Nonuse: Structural Connectivity Within Attentional and Premotor Networks Predicts Paretic Arm Use Post-stroke",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.11.22.26368712v1?rss=1",
+      "date": null,
+      "source": "medRxiv neurology",
+      "filter": "neurology"
     },
     {
-      "title": "Embedding Highly Localized Weather Conditions into Electricity Demand Forecasting through Deep Learning",
-      "url": "https://arxiv.org/abs/2612.06335",
-      "date": "2026-12-07",
-      "source": "arXiv cs.LG",
-      "filter": "methods"
+      "title": "Acute infections and long-term conditions.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43149730/",
+      "date": "2026-12-01",
+      "source": "Nature Medicine",
+      "filter": "nature"
     },
     {
-      "title": "BitECG: Ultra-Compact 1.58-bit Ternary Neural Networks for Real-Time Edge ECG Biometrics",
-      "url": "https://arxiv.org/abs/2612.06337",
-      "date": "2026-12-07",
-      "source": "arXiv cs.LG",
-      "filter": "methods"
+      "title": "Inner hair cell-targeted AAV gene therapy in DFNB9 congenital deafness: a single-arm trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43149729/",
+      "date": "2026-12-01",
+      "source": "Nature Medicine",
+      "filter": "nature"
     },
     {
-      "title": "GOPHERS: UWB-Enabled Soil Compaction Estimation via Classical Machine Learning",
-      "url": "https://arxiv.org/abs/2612.06608",
-      "date": "2026-12-07",
-      "source": "arXiv cs.LG",
-      "filter": "methods"
+      "title": "Post-CAR T enterocolitis and the risks of living drugs.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139894/",
+      "date": "2026-12-01",
+      "source": "Nature Medicine",
+      "filter": "nature"
     },
     {
-      "title": "TraceDx: Criticality-Weighted Atomic Facts as a Training Signal for Sequential Clinical Diagnosis",
-      "url": "https://arxiv.org/abs/2612.07046",
-      "date": "2026-12-07",
-      "source": "arXiv cs.LG",
-      "filter": "methods"
+      "title": "Spike-frequency adaptation is inherent to sodium-based excitability and tied to the energetic cost of spiking",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771473v1?rss=1",
+      "date": null,
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
     },
     {
-      "title": "MDFNet: Multi-Dimension Fusion of EEG Features for Auditory Spatial Attention Decoding",
-      "url": "https://arxiv.org/abs/2612.07083",
-      "date": "2026-12-07",
-      "source": "arXiv cs.LG",
-      "filter": "methods"
+      "title": "Intersectional neuropeptide signaling in the bed nucleus of the stria terminalis coordinates dissociable nodes of social defense",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771146v1?rss=1",
+      "date": null,
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
     },
     {
-      "title": "Forecasting Global Ocean Eddies with Physics-Informed Deep Learning",
-      "url": "https://arxiv.org/abs/2612.07085",
-      "date": "2026-12-07",
-      "source": "arXiv cs.LG",
-      "filter": "methods"
+      "title": "Causal evidence for distinct neural control of selection precision in feature-based attention",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771342v1?rss=1",
+      "date": null,
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
+    },
+    {
+      "title": "Olfactory fear learning induces acquired and heritable odor-evoked noradrenergic responses",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.772040v1?rss=1",
+      "date": null,
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
+    },
+    {
+      "title": "Autonomic Neural Performance Index Estimation Using Cardiovascular, Respiratory and Behavioral Recordings.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770767v1?rss=1",
+      "date": null,
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
+    },
+    {
+      "title": "Sex Differences in Early Face Encoding Vary Between Adolescents and Adults",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770382v1?rss=1",
+      "date": null,
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
+    },
+    {
+      "title": "SARM1 couples ferroptotic stress to axonal and neuronal destruction",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771228v1?rss=1",
+      "date": null,
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
     }
   ],
   "authorItems": [],
   "live": true,
   "errors": [
+    "RSS arXiv cs.CV: HTTP Error 403: Forbidden",
     "RSS arXiv q-bio.NC: HTTP Error 403: Forbidden"
   ]
 }
