@@ -1,41 +1,34 @@
 {
-  "fetchedAt": "2026-12-10T01:13:49Z",
+  "fetchedAt": "2026-12-11T04:01:33Z",
   "itemCount": 36,
   "items": [
     {
-      "title": "TopoPath-Zero: Topology-Constrained Multi-Vision-Language Reasoning for Label-Free Histopathology Tissue Segmentation",
-      "url": "https://arxiv.org/abs/2612.12627",
-      "date": "2026-12-09",
-      "source": "arXiv cs.CV",
+      "title": "Brain Specializations for Reading Music and Words: A 7-Tesla fMRI Study in Musicians and Non-Musicians",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.771195v1?rss=1",
+      "date": null,
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
+    },
+    {
+      "title": "The Bonn EEG dataset was never designed for epilepsy diagnosis",
+      "url": "https://arxiv.org/abs/2612.15061",
+      "date": "2026-12-10",
+      "source": "arXiv cs.LG",
       "filter": "methods"
     },
     {
-      "title": "ScaleBrain: A Scale-Consistent Framework for EEG Foundation Models",
-      "url": "https://arxiv.org/abs/2611.14035",
-      "date": "2026-12-09",
-      "source": "arXiv q-bio.NC",
+      "title": "Decoding Clinical Trial Results through High-Order Interactions via Quantum Machine Learning",
+      "url": "https://arxiv.org/abs/2612.10469",
+      "date": "2026-12-10",
+      "source": "arXiv cs.LG",
       "filter": "methods"
     },
     {
-      "title": "mT-Net: Mutual Transformer-based explainable multimodal fusion for segmentation of 115 brain regions.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43154301/",
-      "date": "2026-12-01",
-      "source": "NeuroImage",
-      "filter": "neuroimaging"
-    },
-    {
-      "title": "CATNUS: Coordinate-aware thalamic nuclei segmentation using T1-weighted MRI.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43154300/",
-      "date": "2026-12-01",
-      "source": "NeuroImage",
-      "filter": "neuroimaging"
-    },
-    {
-      "title": "Iterative Performance Enhancement of AI Brain Metastasis Detection and Segmentation in Successive Commercial Versions: Optimizing Success via Human Guidance.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43158332/",
-      "date": "2026-12-01",
-      "source": "Neuro-Oncology",
-      "filter": "neuro-oncology"
+      "title": "Acute stress alters dorsal anterior cingulate GABA dynamics: an interleaved 7T fMRS-fMRI study",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772572v1?rss=1",
+      "date": null,
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
     },
     {
       "title": "Processing Pipelines for Tracking Longitudinal -FDG PET Decline in Neurodegenerative Dementias",
@@ -45,216 +38,226 @@
       "filter": "neurology"
     },
     {
-      "title": "Amyloid PET Status Defined by Clinical Read versus Centiloid Quantitation: Discordance as an Indicator of Emergent Pathology",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.03.26369594v1?rss=1",
+      "title": "Supervised Machine Learning for Predicting Intimate Partner Violence from Population-Based Survey Data",
+      "url": "https://arxiv.org/abs/2612.13757",
+      "date": "2026-12-10",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
+    },
+    {
+      "title": "Continuous Quantification of Intervertebral Disc Degeneration on T2-Weighted MRI Using Interpretable Additive Models",
+      "url": "https://arxiv.org/abs/2612.13762",
+      "date": "2026-12-10",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
+    },
+    {
+      "title": "A Deconfounded Memory Mechanism for Machine Learning Engineer Agent Systems",
+      "url": "https://arxiv.org/abs/2612.14007",
+      "date": "2026-12-10",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
+    },
+    {
+      "title": "Graph Neural Networks versus Gated Recurrent Units Only for approximate bayesian MU-MIMO detectors",
+      "url": "https://arxiv.org/abs/2612.14718",
+      "date": "2026-12-10",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
+    },
+    {
+      "title": "Bridging Representation and Optimization in Physics-Informed Neural Networks via Spectrum-Aware Feasible Manifold Learning",
+      "url": "https://arxiv.org/abs/2612.14753",
+      "date": "2026-12-10",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
+    },
+    {
+      "title": "Learning Potential-Only Hamiltonian Neural Networks from Position-Only Data",
+      "url": "https://arxiv.org/abs/2612.15103",
+      "date": "2026-12-10",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
+    },
+    {
+      "title": "The Cost of Nonlinearity in Fault-Tolerant Quantum Neural Networks",
+      "url": "https://arxiv.org/abs/2612.14542",
+      "date": "2026-12-10",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
+    },
+    {
+      "title": "Unsupervised Tissue Segmentation of Histopathological Whole Slide Images",
+      "url": "https://arxiv.org/abs/2612.14987",
+      "date": "2026-12-10",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
+    },
+    {
+      "title": "Machine Learning in Micromobility: A Systematic Review of Datasets, Techniques, and Applications",
+      "url": "https://arxiv.org/abs/2508.16135",
+      "date": "2026-12-10",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
+    },
+    {
+      "title": "OUI as a Structural Observable: Towards an Activation-Centric View of Neural Network Training",
+      "url": "https://arxiv.org/abs/2605.11570",
+      "date": "2026-12-10",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
+    },
+    {
+      "title": "Reward-rate Policy Gradient for Efficient Machine Learning Engineering Agents",
+      "url": "https://arxiv.org/abs/2609.36393",
+      "date": "2026-12-10",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
+    },
+    {
+      "title": "HyDI: A hybrid Deep Learning-Inductive Logic Programming ensemble for multi-label classification",
+      "url": "https://arxiv.org/abs/2609.37740",
+      "date": "2026-12-10",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
+    },
+    {
+      "title": "Approximation Limits of Spectral Graph Neural Networks on Periodic Lattices",
+      "url": "https://arxiv.org/abs/2610.22713",
+      "date": "2026-12-10",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
+    },
+    {
+      "title": "Sparsity-driven emergence of functional modularity in multitask neural networks",
+      "url": "https://arxiv.org/abs/2610.32153",
+      "date": "2026-12-10",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
+    },
+    {
+      "title": "The Nature of Optimization in Deep Learning",
+      "url": "https://arxiv.org/abs/2612.12284",
+      "date": "2026-12-10",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
+    },
+    {
+      "title": "Why Does Deep Learning Generalize? Coherent Fitting",
+      "url": "https://arxiv.org/abs/2612.13660",
+      "date": "2026-12-10",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
+    },
+    {
+      "title": "Marginal and Conditional Importance Measures from Machine Learning Models and Their Relationship with Conditional Average Treatment Effect",
+      "url": "https://arxiv.org/abs/2501.16988",
+      "date": "2026-12-10",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
+    },
+    {
+      "title": "Laser interferometry as a robust neuromorphic platform for machine learning",
+      "url": "https://arxiv.org/abs/2601.18047",
+      "date": "2026-12-10",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
+    },
+    {
+      "title": "ssbroyden-optimistix: A package for the self-scaled Broyden family of quasi-Newton methods in JAX, for scientific machine learning",
+      "url": "https://arxiv.org/abs/2603.10599",
+      "date": "2026-12-10",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
+    },
+    {
+      "title": "Reactivity-Informed Machine Learning for Performance Prediction and Design Space Exploration of Alkali-Activated Slag",
+      "url": "https://arxiv.org/abs/2606.06765",
+      "date": "2026-12-10",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
+    },
+    {
+      "title": "Ultra-Peripheral Collisions as a Nuclear-Structure Interferometer with Interpretable Multitask Deep Learning",
+      "url": "https://arxiv.org/abs/2606.23353",
+      "date": "2026-12-10",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
+    },
+    {
+      "title": "Neuro-Geospatial Modelling of EEG Affective States Using Literature-Informed and Co-Registered Environmental Context",
+      "url": "https://arxiv.org/abs/2608.20807",
+      "date": "2026-12-10",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
+    },
+    {
+      "title": "LLM Report Pseudo-Labeling for Multi-Label Knee MRI Classification: Shared Errors, Bounded Student Gains, and Evaluation Pitfalls",
+      "url": "https://arxiv.org/abs/2612.03312",
+      "date": "2026-12-10",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
+    },
+    {
+      "title": "Reliability and stability of EEG features commonly used to predict neurodevelopmental outcomes",
+      "url": "https://arxiv.org/abs/2612.15354",
+      "date": "2026-12-10",
+      "source": "arXiv q-bio.NC",
+      "filter": "methods"
+    },
+    {
+      "title": "An Indirect Behavioral-Level Examination of Brain Entanglement and Prospects for Human-Brain-like AGI Architectures",
+      "url": "https://arxiv.org/abs/2609.09226",
+      "date": "2026-12-10",
+      "source": "arXiv q-bio.NC",
+      "filter": "methods"
+    },
+    {
+      "title": "Deep source imaging with OP-MEG: leveraging flexible sensor placement and advanced forward models",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772511v1?rss=1",
       "date": null,
-      "source": "medRxiv neurology",
-      "filter": "neurology"
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
     },
     {
-      "title": "Differential microglial involvement in grey and white matter in frontotemporal dementia: PET, blood, clinical, and post mortem correlates",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.02.26369483v1?rss=1",
+      "title": "Site-specific TMS-evoked EEG responses across the face, hand, and leg areas of the primary motor cortex",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772405v1?rss=1",
       "date": null,
-      "source": "medRxiv neurology",
-      "filter": "neurology"
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
     },
     {
-      "title": "Unified Hypothesis-Driven Multi-Object Tracking and Point Cloud Segmentation for Asynchronous Automotive Radars",
-      "url": "https://arxiv.org/abs/2612.12224",
-      "date": "2026-12-09",
-      "source": "arXiv cs.CV",
-      "filter": "methods"
+      "title": "Proteomics identifies plasma FAM177A1 and immune mediators as potential disease biomarkers for patients diagnosed with FAM177A1-Related Disorder",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772594v1?rss=1",
+      "date": null,
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
     },
     {
-      "title": "Gaze as Images: Evaluating Frozen Vision-Language Encoders for Distinguishing Autism Subgroups by IQ",
-      "url": "https://arxiv.org/abs/2612.12258",
-      "date": "2026-12-09",
-      "source": "arXiv cs.CV",
-      "filter": "methods"
+      "title": "Functional Analysis and Structural Modeling of the aNeurexin1 - Neuroligin3 Complex at Mouse Hippocampal GABAergic Synapses",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772291v1?rss=1",
+      "date": null,
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
     },
     {
-      "title": "Rewiring Brain-to-Vision Mapping: Hierarchical Embedding Alignment for Brain Decoding",
-      "url": "https://arxiv.org/abs/2612.12339",
-      "date": "2026-12-09",
-      "source": "arXiv cs.CV",
-      "filter": "methods"
+      "title": "Information-guided neuronal sampling for efficient prediction of brain hemodynamics",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772120v1?rss=1",
+      "date": null,
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
     },
     {
-      "title": "TotalChest: An Automatic 71-Structure Segmentation Model for Chest CT with Application to Anatomical Network Analysis",
-      "url": "https://arxiv.org/abs/2612.12612",
-      "date": "2026-12-09",
-      "source": "arXiv cs.CV",
-      "filter": "methods"
-    },
-    {
-      "title": "HiFuse: A Hierarchical Visual Fusion Framework for Unified EEG Visual Decoding",
-      "url": "https://arxiv.org/abs/2612.12650",
-      "date": "2026-12-09",
-      "source": "arXiv cs.CV",
-      "filter": "methods"
-    },
-    {
-      "title": "Report-Derived Pseudo-Labels for MRI-Only Knee Abnormality Classification Under Extreme Label Scarcity: An Exploratory Study",
-      "url": "https://arxiv.org/abs/2612.12896",
-      "date": "2026-12-09",
-      "source": "arXiv cs.CV",
-      "filter": "methods"
-    },
-    {
-      "title": "Towards More Robust Representations for Low-Resource Clinical Diagnosis: Parkinson's Disease Detection as a Test Case",
-      "url": "https://arxiv.org/abs/2612.13023",
-      "date": "2026-12-09",
-      "source": "arXiv cs.CV",
-      "filter": "methods"
-    },
-    {
-      "title": "MICS-Bench: A Benchmark of Foundation Models for Medical In-Context Segmentation",
-      "url": "https://arxiv.org/abs/2612.13165",
-      "date": "2026-12-09",
-      "source": "arXiv cs.CV",
-      "filter": "methods"
-    },
-    {
-      "title": "3D Few-Shot Medical Image Segmentation via Minimal-Context Annotation",
-      "url": "https://arxiv.org/abs/2612.13244",
-      "date": "2026-12-09",
-      "source": "arXiv cs.CV",
-      "filter": "methods"
-    },
-    {
-      "title": "MSAF-NeXt: A Unified Multi-Scale Feature Fusion Framework for Facial Emotion Recognition Across Benchmark and Autism-Related Datasets",
-      "url": "https://arxiv.org/abs/2612.13268",
-      "date": "2026-12-09",
-      "source": "arXiv cs.CV",
-      "filter": "methods"
-    },
-    {
-      "title": "BC100-MultiSet: A Dataset and Multi-Task Framework for H&E-based Breast Cancer Biomarker Prediction with Nuclear Maps for Morphological Interpretation",
-      "url": "https://arxiv.org/abs/2612.11823",
-      "date": "2026-12-09",
-      "source": "arXiv cs.CV",
-      "filter": "methods"
-    },
-    {
-      "title": "This Person Does Not Exist: Synthetic-Subject Augmentation for Cross-Subject EEG Decoding",
-      "url": "https://arxiv.org/abs/2612.12179",
-      "date": "2026-12-09",
-      "source": "arXiv cs.CV",
-      "filter": "methods"
-    },
-    {
-      "title": "Delayed Bidirectional Alignment via Disentangled Audio Semantics for Audio-Visual Segmentation",
-      "url": "https://arxiv.org/abs/2512.20117",
-      "date": "2026-12-09",
-      "source": "arXiv cs.CV",
-      "filter": "methods"
-    },
-    {
-      "title": "$\\mu$Class: Object-aware Classification with Vision Foundation Models in Biomedical Imaging",
-      "url": "https://arxiv.org/abs/2603.19802",
-      "date": "2026-12-09",
-      "source": "arXiv cs.CV",
-      "filter": "methods"
-    },
-    {
-      "title": "Spiking Neural Networks for Energy-Efficient Object Detection in Forward-Looking Sonar Imagery",
-      "url": "https://arxiv.org/abs/2608.22072",
-      "date": "2026-12-09",
-      "source": "arXiv cs.CV",
-      "filter": "methods"
-    },
-    {
-      "title": "Dual-Budget Risk-Controlled Adoption of Fixed Segmentation Updates",
-      "url": "https://arxiv.org/abs/2611.28122",
-      "date": "2026-12-09",
-      "source": "arXiv cs.CV",
-      "filter": "methods"
-    },
-    {
-      "title": "Longitudinal Structural MRI in Alzheimer's Disease: Bridging Measurement, Progression Modeling, and Prediction",
-      "url": "https://arxiv.org/abs/2612.09783",
-      "date": "2026-12-09",
-      "source": "arXiv cs.CV",
-      "filter": "methods"
-    },
-    {
-      "title": "BrainWAM: Action-Space Coordination of Semantic Priors and Predictive Dynamics for Autonomous Driving",
-      "url": "https://arxiv.org/abs/2608.12854",
-      "date": "2026-12-09",
-      "source": "arXiv cs.CV",
-      "filter": "methods"
-    },
-    {
-      "title": "A group-theoretic framework for machine learning in hyperbolic spaces",
-      "url": "https://arxiv.org/abs/2501.06934",
-      "date": "2026-12-09",
-      "source": "arXiv cs.LG",
-      "filter": "methods"
-    },
-    {
-      "title": "A Diffusion-Contrastive Graph Neural Network with Virtual Nodes for Wind Nowcasting in Unmonitored Locations",
-      "url": "https://arxiv.org/abs/2604.10328",
-      "date": "2026-12-09",
-      "source": "arXiv cs.LG",
-      "filter": "methods"
-    },
-    {
-      "title": "Neural Networks Provably Learn Spectral Representations for Group Composition",
-      "url": "https://arxiv.org/abs/2606.02993",
-      "date": "2026-12-09",
-      "source": "arXiv cs.LG",
-      "filter": "methods"
-    },
-    {
-      "title": "Learned, Relied Upon, or Necessary? Separating Checkpoint Dependence from Task-Level Value in Sheaf Graph Neural Networks",
-      "url": "https://arxiv.org/abs/2607.25387",
-      "date": "2026-12-09",
-      "source": "arXiv cs.LG",
-      "filter": "methods"
-    },
-    {
-      "title": "DeepLINK-T: deep learning inference for time series data using knockoffs and LSTM with applications to metagenomic data",
-      "url": "https://arxiv.org/abs/2404.04317",
-      "date": "2026-12-09",
-      "source": "arXiv cs.LG",
-      "filter": "methods"
-    },
-    {
-      "title": "A Nonparametric Statistics Approach to Feature Selection in Deep Neural Networks with Theoretical Guarantees",
-      "url": "https://arxiv.org/abs/2512.13565",
-      "date": "2026-12-09",
-      "source": "arXiv cs.LG",
-      "filter": "methods"
-    },
-    {
-      "title": "Modularity-preserving growth in neural networks",
-      "url": "https://arxiv.org/abs/2612.13240",
-      "date": "2026-12-09",
-      "source": "arXiv q-bio.NC",
-      "filter": "methods"
-    },
-    {
-      "title": "Automatic Training and Optimization of Biorealistic Spiking Neural Networks via Exact, Event-Based Gradients",
-      "url": "https://arxiv.org/abs/2612.13289",
-      "date": "2026-12-09",
-      "source": "arXiv q-bio.NC",
-      "filter": "methods"
-    },
-    {
-      "title": "Connectome-guided qubit layout for a quantum generative model of brain activity",
-      "url": "https://arxiv.org/abs/2612.13528",
-      "date": "2026-12-09",
-      "source": "arXiv q-bio.NC",
-      "filter": "methods"
-    },
-    {
-      "title": "Sensorimotor interactions in the human brain: prediction, reweighting and the path to precision neuromodulation.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43154302/",
-      "date": "2026-12-01",
-      "source": "NeuroImage",
-      "filter": "neuroimaging"
+      "title": "Modulation of low repeat timing-dependent LTP at CA1 pyramidal cell synapses by endogenously released catecholamines along the longitudinal axis of the mouse hippocampus",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772284v1?rss=1",
+      "date": null,
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
     }
   ],
   "authorItems": [],
-  "live": true
+  "live": true,
+  "errors": [
+    "RSS arXiv cs.CV: HTTP Error 403: Forbidden"
+  ]
 }
