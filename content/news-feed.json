@@ -1,13 +1,20 @@
 {
-  "fetchedAt": "2026-12-13T02:30:04Z",
+  "fetchedAt": "2026-12-14T02:16:58Z",
   "itemCount": 36,
   "items": [
     {
-      "title": "Enhancing subcortical and hippocampal subfield segmentation with a 3D hybrid CNN-Mamba architecture.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43163516/",
-      "date": "2027-03-01",
-      "source": "NeuroImage",
-      "filter": "neuroimaging"
+      "title": "Three-Dimensional Microanatomical Reconstruction of the Human Inner Ear Using Deep-Learning Segmentation: Application of CODA to Sensorineural Hearing Loss in Otosclerosis",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.771793v1?rss=1",
+      "date": null,
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
+    },
+    {
+      "title": "ArborSeg: annotation-free 3D segmentation and analysis of arborized cells in whole brains",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772992v1?rss=1",
+      "date": null,
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
     },
     {
       "title": "Determinants of quality of life in patients with well-controlled epilepsy: disutilities of antiseizure medications versus seizures",
@@ -24,11 +31,39 @@
       "filter": "neurology"
     },
     {
-      "title": "Ketamine Induces Changes in Neural Complexity: A Multi-metric Cross-over EEG Study Analyzed with Mixed, Bayesian, and Permutation Approaches.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43172455/",
-      "date": "2026-12-01",
-      "source": "NeuroImage",
-      "filter": "neuroimaging"
+      "title": "A lung-brain pathway coordinates cardiorespiratory regulation and limits organ stress during exercise",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.771580v1?rss=1",
+      "date": null,
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
+    },
+    {
+      "title": "Heatwaves drastically alter collective social behavior and the brain transcriptome of worker bumblebees",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.773008v1?rss=1",
+      "date": null,
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
+    },
+    {
+      "title": "Evolution of Age-Related Brain Iron Accumulation: Exploring a Potential Factor in Human-Specific Vulnerability in Neurodegeneration",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.772613v1?rss=1",
+      "date": null,
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
+    },
+    {
+      "title": "Comparing intrinsic timescales from neurons to field potentials in the human brain",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.773073v1?rss=1",
+      "date": null,
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
+    },
+    {
+      "title": "Causal perturbation of deep-brain reward-cue processing by low-intensity transcranial focused ultrasound in behaving animals",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772285v1?rss=1",
+      "date": null,
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
     },
     {
       "title": "Deep grey matter atrophy across neurodegenerative disorders: a normative modelling study",
@@ -45,39 +80,18 @@
       "filter": "nih"
     },
     {
-      "title": "Brain state-dependent reorganization of cortex-wide tactile responses in Shank3 mutant mice",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772831v1?rss=1",
+      "title": "Subthalamic Deep Brain Stimulation Modulates Disparity-Driven but not Blur-Driven Vergence in Parkinsons Disease",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.10.26370184v1?rss=1",
       "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
+      "source": "medRxiv neurology",
+      "filter": "neurology"
     },
     {
-      "title": "Brain-intrinsic innate inflammation engages glia but spares neuronal excitability",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772537v1?rss=1",
+      "title": "Digital rhythm-based home intervention after acquired brain injury: A randomized controlled trial",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.11.26370232v1?rss=1",
       "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "Sex-dependent timing of tactile recovery after ischemic stroke",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772744v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "Paired single nucleus multiome analysis identifies disrupted cis-regulatory networks in the substantia nigra of donors with Parkinsons Disease and Lewy Body Dementia",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772279v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "Cell-type-specific mitochondrial proteomes and exceptional mtDNA longevity in the adult mouse brain",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.773132v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
+      "source": "medRxiv neurology",
+      "filter": "neurology"
     },
     {
       "title": "Ground truth comparison of connectivity methods reveals contradictory directions of seizure propagation",
@@ -157,99 +171,85 @@
       "filter": "neurology"
     },
     {
-      "title": "Brain Structural Phenotype-based Stratified Normative Modeling for Individualized Brain Assessment",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.06.26368707v1?rss=1",
-      "date": null,
-      "source": "medRxiv neurology",
-      "filter": "neurology"
-    },
-    {
-      "title": "Functional neuroanatomical pattern of encoding quality during narrative encoding predicts subsequent story ending originality.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43172456/",
-      "date": "2026-12-01",
-      "source": "NeuroImage",
-      "filter": "neuroimaging"
-    },
-    {
-      "title": "Corrigendum to \"From Cell to Circuit: Altered Functional Network Topology in iPSC-derived Neuronal Circuits in Major Depressive Disorder\" [NeuroImage 344 (2026) 122309].",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43167101/",
-      "date": "2026-12-01",
-      "source": "NeuroImage",
-      "filter": "neuroimaging"
-    },
-    {
-      "title": "The catechol structure of catecholamines rescues memory and synaptic function by reducing amyloid burden in an Alzheimer's disease mouse model",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772097v1?rss=1",
+      "title": "Ryanodine receptor leak impairs subicular neuron excitability and signal integration in a Fragile X mouse model",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772366v1?rss=1",
       "date": null,
       "source": "bioRxiv neuroscience",
       "filter": "nih"
     },
     {
-      "title": "Threat-Evoked Prefrontal Activity Is Associated With a More Favorable Course of Transdiagnostic Internalizing Symptoms",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.771444v1?rss=1",
+      "title": "Cerebrovascular transport of monoamine tracers and regulation of droxidopa-evoked noradrenaline signalling by endothelial dopa decarboxylase",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.773026v1?rss=1",
       "date": null,
       "source": "bioRxiv neuroscience",
       "filter": "nih"
     },
     {
-      "title": "Calibration of the human fear system: unmasking individual differences",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773184v1?rss=1",
+      "title": "Distinct encoding of social competition by nucleus accumbens and prefrontal cortical dopamine signals",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772647v1?rss=1",
       "date": null,
       "source": "bioRxiv neuroscience",
       "filter": "nih"
     },
     {
-      "title": "Aging induces expression of the innate immune regulator Irak3 in striatal D1 and D2 medium spiny neurons of mice: a single-cell transcriptomic analysis",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772709v1?rss=1",
+      "title": "Mapping variant effects on neuronal activity using a novel in vivo ORF screening platform",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772973v1?rss=1",
       "date": null,
       "source": "bioRxiv neuroscience",
       "filter": "nih"
     },
     {
-      "title": "Expanded AIS in Large Human Cortical Pyramidal Neurons Accelerates Action Potentials",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773196v1?rss=1",
+      "title": "Limited constancy of liquid composition judgments across lighting directions",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.773042v1?rss=1",
       "date": null,
       "source": "bioRxiv neuroscience",
       "filter": "nih"
     },
     {
-      "title": "Limited Generalization of Visual Representations from Static to Dynamic Conditions",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.773048v1?rss=1",
+      "title": "A neural clock underlying an auditory memory",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772944v1?rss=1",
       "date": null,
       "source": "bioRxiv neuroscience",
       "filter": "nih"
     },
     {
-      "title": "Causal inference in scalable feedforward networks for multisensory integration across reference frames.",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772350v1?rss=1",
+      "title": "Cerebellar shaping of motor cortical preparatory states underlies predictive control of movement",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772963v1?rss=1",
       "date": null,
       "source": "bioRxiv neuroscience",
       "filter": "nih"
     },
     {
-      "title": "Neutrophil JAK2 modulation improves Alzheimers disease (AD) outcomes in 3xTg female while worsening outcomes in 3xTg male.",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.773027v1?rss=1",
+      "title": "Distinct transcriptional profiles of dorsal and ventral prefrontal projections to thalamus and striatum",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.773020v1?rss=1",
       "date": null,
       "source": "bioRxiv neuroscience",
       "filter": "nih"
     },
     {
-      "title": "Distributed encoding of behavioral variables in auditory cortex shows structured laminar and subregional organization",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772759v1?rss=1",
+      "title": "Sensorimotor beta oscillations during the during the planning and execution of interceptive movements",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772596v1?rss=1",
       "date": null,
       "source": "bioRxiv neuroscience",
       "filter": "nih"
     },
     {
-      "title": "Deciding while walking - extended action-planning horizon in premotor cortex for remote targets",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772905v1?rss=1",
+      "title": "Adversity-linked cell-type-specific molecular changes in the orbitofrontal cortex in major psychiatric disorders",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773433v1?rss=1",
       "date": null,
       "source": "bioRxiv neuroscience",
       "filter": "nih"
     },
     {
-      "title": "Efficient Generation of Trunk Neural Crest Cells from Human Pluripotent Stem Cells for Derivation of Peripheral Neurons and Glia",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772764v1?rss=1",
+      "title": "Rapid novelty detection in mouse primary visual cortex",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.773010v1?rss=1",
+      "date": null,
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
+    },
+    {
+      "title": "Online planning reshapes preparation and initiation in the primate motor circuit",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772946v1?rss=1",
       "date": null,
       "source": "bioRxiv neuroscience",
       "filter": "nih"
