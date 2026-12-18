@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T17:00:56Z",
+  "fetchedAt": "2026-12-18T16:34:00Z",
   "itemCount": 36,
   "items": [
     {
@@ -17,25 +17,53 @@
       "filter": "neurology"
     },
     {
-      "title": "Enhancing subcortical and hippocampal subfield segmentation with a 3D hybrid CNN-Mamba architecture.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43163516/",
-      "date": "2027-03-01",
-      "source": "NeuroImage",
-      "filter": "neuroimaging"
-    },
-    {
-      "title": "Association of Mass Spectrometry-Based Plasma Biomarkers With Postmortem Alzheimer Disease Neuropathology.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43197978/",
-      "date": "2027-02-01",
-      "source": "Neurology",
-      "filter": "neurology"
-    },
-    {
-      "title": "Distinct contributions of weighted averaging and ICA denoising to timeseries stability and task sensitivity in multi-echo fMRI",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774246v1?rss=1",
+      "title": "Behavioral and neuroimaging methods reveal improved brain and communication function with novel hearing aid noise management",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774668v1?rss=1",
       "date": null,
       "source": "bioRxiv neuroscience",
       "filter": "nih"
+    },
+    {
+      "title": "A Unified Framework for Automated Report Generation from Multi-Sequence Fetal Brain MRI",
+      "url": "https://arxiv.org/abs/2612.27888",
+      "date": "2026-12-18",
+      "source": "arXiv cs.CV",
+      "filter": "methods"
+    },
+    {
+      "title": "Brain-Guided Personalized Calibration for EEG-to-Image Retrieval Beyond Encoder Adaptation",
+      "url": "https://arxiv.org/abs/2612.28754",
+      "date": "2026-12-18",
+      "source": "arXiv cs.CV",
+      "filter": "methods"
+    },
+    {
+      "title": "Noise Effects on CNN, Transformer, and MambaOut Architectures in Brain MRI Classification",
+      "url": "https://arxiv.org/abs/2612.27562",
+      "date": "2026-12-18",
+      "source": "arXiv cs.CV",
+      "filter": "methods"
+    },
+    {
+      "title": "Unsupervised Domain Adaptation via Content Alignment for Hippocampus Segmentation",
+      "url": "https://arxiv.org/abs/2510.13075",
+      "date": "2026-12-18",
+      "source": "arXiv cs.CV",
+      "filter": "methods"
+    },
+    {
+      "title": "Spatio-Temporal and Clinical Conditioning for Fine-Grained Radiology Report Retrieval",
+      "url": "https://arxiv.org/abs/2607.02024",
+      "date": "2026-12-18",
+      "source": "arXiv cs.CV",
+      "filter": "methods"
+    },
+    {
+      "title": "Optimization in Sparse 2D to Dense 3D Weakly Supervised Learning: Application to Multi-Label Segmentation of Large ex vivo MRI Data",
+      "url": "https://arxiv.org/abs/2605.12753",
+      "date": "2026-12-18",
+      "source": "arXiv cs.CV",
+      "filter": "methods"
     },
     {
       "title": "Phase coherence of multidien epilepsy cycles in longitudinal EEG and heart rate recordings",
@@ -73,200 +101,163 @@
       "filter": "neurology"
     },
     {
-      "title": "Brain prefrontal-striatal white matter connectivity in fibromyalgia: A pilot analysis of reward circuit microstructural integrity.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43182294/",
-      "date": "2027-03-01",
-      "source": "NeuroImage",
-      "filter": "neuroimaging"
+      "title": "TEA: Template Evolution-and-Allocation for Open-Vocabulary Domain Generalized Segmentation in Urban Scenes",
+      "url": "https://arxiv.org/abs/2612.28023",
+      "date": "2026-12-18",
+      "source": "arXiv cs.CV",
+      "filter": "methods"
     },
     {
-      "title": "Headache subtype classification with synthetic 7 Tesla MRI generated from standard 3 Tesla imaging.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43182273/",
-      "date": "2027-03-01",
-      "source": "NeuroImage",
-      "filter": "neuroimaging"
+      "title": "Surface Position Estimation and Three-Dimensional Shape Reconstruction from Interference Fringe Images Using Deep Learning",
+      "url": "https://arxiv.org/abs/2612.28306",
+      "date": "2026-12-18",
+      "source": "arXiv cs.CV",
+      "filter": "methods"
     },
     {
-      "title": "Stroke and Survival Outcomes in Patients With Lymphoma: A Nationwide Population-Based Cohort Study.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43197980/",
-      "date": "2027-02-01",
-      "source": "Neurology",
-      "filter": "neurology"
+      "title": "Beyond Pixels: Hierarchical Prototype Reasoning for Efficient Few-Shot Whole-Slide Segmentation",
+      "url": "https://arxiv.org/abs/2612.28313",
+      "date": "2026-12-18",
+      "source": "arXiv cs.CV",
+      "filter": "methods"
     },
     {
-      "title": "Autophagic clearance of SOD1 aggregates by CCT6 alleviates ALS pathology",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773445v1?rss=1",
+      "title": "Variational Neural Networks: A Unified Framework to Turn Variational Models into Deep Neural Networks",
+      "url": "https://arxiv.org/abs/2612.28323",
+      "date": "2026-12-18",
+      "source": "arXiv cs.CV",
+      "filter": "methods"
+    },
+    {
+      "title": "Few-Shot Transductive Retrieval for Robust MRI Quality Checks",
+      "url": "https://arxiv.org/abs/2612.28566",
+      "date": "2026-12-18",
+      "source": "arXiv cs.CV",
+      "filter": "methods"
+    },
+    {
+      "title": "Region-of-Interest Warping for Efficient Semantic Segmentation of Driving Scenes",
+      "url": "https://arxiv.org/abs/2612.28637",
+      "date": "2026-12-18",
+      "source": "arXiv cs.CV",
+      "filter": "methods"
+    },
+    {
+      "title": "Certifying Segmentation Performance Gains Under Benchmark Reweighting",
+      "url": "https://arxiv.org/abs/2612.28719",
+      "date": "2026-12-18",
+      "source": "arXiv cs.CV",
+      "filter": "methods"
+    },
+    {
+      "title": "When Segmentation Shapes Explanation: A Preliminary Study of LIME Reliability in Administrative Document Image Classification",
+      "url": "https://arxiv.org/abs/2612.28747",
+      "date": "2026-12-18",
+      "source": "arXiv cs.CV",
+      "filter": "methods"
+    },
+    {
+      "title": "Structure as State, Not Skip: Bridging Semantic Representation and Structural Detail for 3D Medical Image Segmentation",
+      "url": "https://arxiv.org/abs/2612.28922",
+      "date": "2026-12-18",
+      "source": "arXiv cs.CV",
+      "filter": "methods"
+    },
+    {
+      "title": "Juno: a Volumetric Foundation Model for Breast MRI",
+      "url": "https://arxiv.org/abs/2612.29117",
+      "date": "2026-12-18",
+      "source": "arXiv cs.CV",
+      "filter": "methods"
+    },
+    {
+      "title": "When the target is still in the input: how added corruptions change what masked pretraining learns in medical imaging",
+      "url": "https://arxiv.org/abs/2612.29120",
+      "date": "2026-12-18",
+      "source": "arXiv cs.CV",
+      "filter": "methods"
+    },
+    {
+      "title": "Preserving Decisions, Not Gradients: Boundary-Margin Functional Memory for Replay-Free Continual Medical Image Segmentation",
+      "url": "https://arxiv.org/abs/2612.29278",
+      "date": "2026-12-18",
+      "source": "arXiv cs.CV",
+      "filter": "methods"
+    },
+    {
+      "title": "Mid-level visual statistics, not semantic embeddings, are the right target for EEG image retrieval",
+      "url": "https://arxiv.org/abs/2612.28299",
+      "date": "2026-12-18",
+      "source": "arXiv cs.CV",
+      "filter": "methods"
+    },
+    {
+      "title": "A Fisher Information Bound for Retrospective Motion Correction and Reconstruction in MRI",
+      "url": "https://arxiv.org/abs/2612.29145",
+      "date": "2026-12-18",
+      "source": "arXiv cs.CV",
+      "filter": "methods"
+    },
+    {
+      "title": "Object Tokens as a Bridge Between Segmentation and Visual Question Answering in Robotic Surgery",
+      "url": "https://arxiv.org/abs/2606.15861",
+      "date": "2026-12-18",
+      "source": "arXiv cs.CV",
+      "filter": "methods"
+    },
+    {
+      "title": "LCM-UNet: Scale-Selective Mamba with Reparameterizable Multi-Basis Local Modeling for Lightweight Skin Lesion Segmentation",
+      "url": "https://arxiv.org/abs/2611.04409",
+      "date": "2026-12-18",
+      "source": "arXiv cs.CV",
+      "filter": "methods"
+    },
+    {
+      "title": "Benchmark Prompt Leakage in Text-Guided Medical Image Segmentation: Counterfactual Audit and Evaluation Protocol",
+      "url": "https://arxiv.org/abs/2611.13970",
+      "date": "2026-12-18",
+      "source": "arXiv cs.CV",
+      "filter": "methods"
+    },
+    {
+      "title": "You're Not a Doctor! Understanding VLM Refusal Invariance across Demographic and Interface Framings of Unanswerable Clinical Queries",
+      "url": "https://arxiv.org/abs/2612.17386",
+      "date": "2026-12-18",
+      "source": "arXiv cs.CV",
+      "filter": "methods"
+    },
+    {
+      "title": "Normative Models for Brain Network Connectivity in Mental Disorders",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.773813v1?rss=1",
       "date": null,
       "source": "bioRxiv neuroscience",
       "filter": "nih"
     },
     {
-      "title": "Linking connectome structure to transient brain dynamics",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774499v1?rss=1",
+      "title": "How the measurement chain shapes estimates of brain dynamics",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774545v1?rss=1",
       "date": null,
       "source": "bioRxiv neuroscience",
       "filter": "nih"
     },
     {
-      "title": "Patient-specific digital brain twins support the therapeutic potential of psilocybin in disorders of consciousness",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774331v1?rss=1",
+      "title": "Sex-Robust Lexical Markers of Aphasia: Equivalence, Reliability, and Implications for Clinical Norms and Automated Assessment",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774355v1?rss=1",
       "date": null,
       "source": "bioRxiv neuroscience",
       "filter": "nih"
     },
     {
-      "title": "Shared spatial patterns of glutamate- and GABA-enriched functional connectivity alterations in autism",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774458v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "Calibrating a brain foundation model to individual viewers",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772790v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "Renal function adjusted pTau217 improves diagnostic performance and cost-efficiency for detection of amyloid pathology",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.15.26370568v1?rss=1",
-      "date": null,
-      "source": "medRxiv neurology",
-      "filter": "neurology"
-    },
-    {
-      "title": "Distinct profiles of ghrelin dysregulation in a cross-sectional study of Parkinson's disease, Lewy body dementias, and Alzheimer's disease",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.15.26370151v1?rss=1",
-      "date": null,
-      "source": "medRxiv neurology",
-      "filter": "neurology"
-    },
-    {
-      "title": "Clinical Genetic Testing in Parkinson's Disease: Update from 34,575 PD GENEration Participants",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.14.26370271v1?rss=1",
-      "date": null,
-      "source": "medRxiv neurology",
-      "filter": "neurology"
-    },
-    {
-      "title": "The shape of relief: cluster-free EEG microstates, unlike band power, follow the analgesic course of neuromodulation within single patients",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.14.26370456v1?rss=1",
-      "date": null,
-      "source": "medRxiv neurology",
-      "filter": "neurology"
-    },
-    {
-      "title": "NULISA singleplex plasma brain-derived pTau217 detects abnormal brain amyloid burden with high accuracy and predicts cognitive decline in an Asian cohort",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.13.26370338v1?rss=1",
-      "date": null,
-      "source": "medRxiv neurology",
-      "filter": "neurology"
-    },
-    {
-      "title": "Frozen brain foundation model representations versus quantitative electroencephalography for predicting neurological outcome after cardiac arrest",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.11.26370282v1?rss=1",
-      "date": null,
-      "source": "medRxiv neurology",
-      "filter": "neurology"
-    },
-    {
-      "title": "When Breathing Loses Its Rhythm: Exercise Unmasks Ventilatory Instability After Stroke",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.11.26370289v1?rss=1",
-      "date": null,
-      "source": "medRxiv neurology",
-      "filter": "neurology"
-    },
-    {
-      "title": "Cohort profile: the Porto Alegre Longitudinal Study of Aging and Neurodegenerative Diseases (PORTO-AD), a self-sustained research cohort in memory care, southern Brazil",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.13.26370352v1?rss=1",
-      "date": null,
-      "source": "medRxiv neurology",
-      "filter": "neurology"
-    },
-    {
-      "title": "The Peril of a Peg.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43197979/",
-      "date": "2027-02-01",
-      "source": "Neurology",
-      "filter": "neurology"
-    },
-    {
-      "title": "The Meaning of Meaning: The Implications of Neural Decoding for Disorders of Consciousness.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43197977/",
-      "date": "2027-02-01",
-      "source": "Neurology",
-      "filter": "neurology"
-    },
-    {
-      "title": "Errors improve frequency discrimination in mice",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773336v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "Oligodendrocyte-Specific Overexpression of Rfwd2 Causes Cognitive Deficits in Mice by Interacting with CNPase",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773373v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "Voltage-Sensor Trapping Underlies Slow Inactivation of Grasshopper Mouse NaV1.8 by Scorpion Venom Peptide NaTx36",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773287v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "Persistent spines mark dynamic neighborhoods during continual motor learning",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.13.748830v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "The Sigma-2 receptor/TMEM97 contributes to resolution of inflammatory pain in the sensory neurons",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773159v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "Treatment heterogeneity and the limits of selective closed-loop neural stimulation: a simulation study",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772983v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "PPM1D Gain-of-Function Variants Attenuate DNA Damage Response Signaling in Human Neural Cells",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.772945v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "Similar Muscle Synergies Can Arise from Distinct Motor Unit Coordination Patterns",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773290v1?rss=1",
+      "title": "ASTER - a light-sheet fluorescence imaging pipeline enabling functional registration and cellular mapping of intact mouse brains with specific reference to barrel cortex",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773261v1?rss=1",
       "date": null,
       "source": "bioRxiv neuroscience",
       "filter": "nih"
     }
   ],
-  "authorItems": [
-    {
-      "title": "MRI derived hippocampal asymmetry identifies hippocampal sclerosis in epilepsy surgical specimens.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42676852/",
-      "date": "2026-01-01",
-      "journal": "Brain communications",
-      "source": "PubMed"
-    }
-  ],
+  "authorItems": [],
   "live": true,
   "errors": [
-    "RSS arXiv cs.CV: HTTP Error 403: Forbidden",
     "RSS arXiv cs.LG: HTTP Error 403: Forbidden",
     "RSS arXiv q-bio.NC: HTTP Error 403: Forbidden"
   ]
