@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T15:39:22Z",
+  "fetchedAt": "2026-12-20T15:54:53Z",
   "itemCount": 36,
   "items": [
     {
@@ -17,11 +17,11 @@
       "filter": "nih"
     },
     {
-      "title": "Clinical Reasoning: A 14-Year-Old Male Patient Presenting With Subacute Ataxia and Seizures.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43204790/",
-      "date": "2027-02-01",
-      "source": "Neurology",
-      "filter": "neurology"
+      "title": "EEG Microstate Development in Early Childhood Tracks the Spatial Reorganization of a Maturing Brain Rhythm",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775182v1?rss=1",
+      "date": null,
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
     },
     {
       "title": "Comparing dimensions of interoception in epilepsy and functional non-epileptic seizures",
@@ -73,11 +73,25 @@
       "filter": "neurology"
     },
     {
-      "title": "Stroke and Survival Outcomes in Patients With Lymphoma: A Nationwide Population-Based Cohort Study.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43197980/",
-      "date": "2027-02-01",
-      "source": "Neurology",
-      "filter": "neurology"
+      "title": "Aging Reshapes Brain Variability Gradients and Their Cognitive-Health Implications in 36,861 Adults",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775136v1?rss=1",
+      "date": null,
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
+    },
+    {
+      "title": "MEG interference rejection with surface harmonics",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775153v1?rss=1",
+      "date": null,
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
+    },
+    {
+      "title": "Transferable hippocampal map-like knowledge representations between abstract and spatial domains",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775131v1?rss=1",
+      "date": null,
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
     },
     {
       "title": "Higher-order information in brain functional connectivity and its association with cognitive state and adolescent development.",
@@ -110,34 +124,6 @@
     {
       "title": "An organized hippocampal representation of a temporally disjointed experience",
       "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774643v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "Remodeling endoplasmic reticulum exit sites with brain-specific estrogen reduces SNc dopaminergic neuron loss in transgenic β2* nAChR-upregulated male parkinsonian mice",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774937v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "Functional organization of social cognition and language in the human hippocampus",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774931v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "White matter-like astrocytes in the dorsomedial striatum regulate neuropathology and motivated behaviors in a mouse model of Huntington 's disease",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774926v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "Common Principles Shape the 3D Organization of Brain White Matter",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.773514v1?rss=1",
       "date": null,
       "source": "bioRxiv neuroscience",
       "filter": "nih"
@@ -199,18 +185,60 @@
       "filter": "neurology"
     },
     {
-      "title": "Teaching NeuroImage: Language Network-Guided Multimodal Resection of a Complex Perisylvian Glioma.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43204791/",
-      "date": "2027-02-01",
-      "source": "Neurology",
-      "filter": "neurology"
+      "title": "When graphs become maps: Evidence for spatial biases in relational inference",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775198v1?rss=1",
+      "date": null,
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
     },
     {
-      "title": "The Peril of a Peg.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43197979/",
-      "date": "2027-02-01",
-      "source": "Neurology",
-      "filter": "neurology"
+      "title": "Shared parieto-frontal neural circuitry but distinct neural representations for spatial attention and serial-order retrieval from verbal working memory",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775165v1?rss=1",
+      "date": null,
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
+    },
+    {
+      "title": "Long-lived yet plastic: multiple timescales of synaptic regulation in vivo",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775098v1?rss=1",
+      "date": null,
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
+    },
+    {
+      "title": "One rule to wire them all: head direction rings and grid tori",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775151v1?rss=1",
+      "date": null,
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
+    },
+    {
+      "title": "The trans-synaptic transfer of pathological tau in the mouse retinocollicular pathway is SNAP25-dependent",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775174v1?rss=1",
+      "date": null,
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
+    },
+    {
+      "title": "Proactive neural motor-goal representations in a sequential action selection task",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775135v1?rss=1",
+      "date": null,
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
+    },
+    {
+      "title": "Primary somatosensory cortex and cerebellum play comprehensive yet flexible roles in affective touch",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774782v1?rss=1",
+      "date": null,
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
+    },
+    {
+      "title": "Distinct temporal trajectories of default mode network dynamics over the course of cognitive task performance.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775127v1?rss=1",
+      "date": null,
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
     },
     {
       "title": "Mechanistic Interpretability for Recurrent Computation: Time-Resolved Circuit Discovery in RNNs",
@@ -225,48 +253,11 @@
       "date": null,
       "source": "bioRxiv neuroscience",
       "filter": "nih"
-    },
-    {
-      "title": "Free choice modulates the neural dynamics of reward-based learning in humans",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.775046v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "Loss of spinal inputs with ageing can cause increased muscle contraction variability during locomotion",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775134v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "Effects of distraction and interruption on auditory working memory across the adult lifespan",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775091v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "Functional Evidence of Human Magnetoreception: An Implicit Multisensory Approach",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.772416v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
     }
   ],
-  "authorItems": [
-    {
-      "title": "MRI derived hippocampal asymmetry identifies hippocampal sclerosis in epilepsy surgical specimens.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42676852/",
-      "date": "2026-01-01",
-      "journal": "Brain communications",
-      "source": "PubMed"
-    }
-  ],
+  "authorItems": [],
   "live": true,
   "errors": [
-    "RSS arXiv cs.CV: HTTP Error 403: Forbidden",
     "RSS arXiv cs.LG: HTTP Error 403: Forbidden",
     "RSS arXiv q-bio.NC: HTTP Error 403: Forbidden"
   ]
