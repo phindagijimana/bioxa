@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T15:54:53Z",
+  "fetchedAt": "2026-12-21T20:00:09Z",
   "itemCount": 36,
   "items": [
     {
@@ -17,11 +17,32 @@
       "filter": "nih"
     },
     {
+      "title": "Is It the Brain or the Scanner? Virtual Rescanning Audits AI-Based Autism Diagnosis Across Hospitals",
+      "url": "https://arxiv.org/abs/2612.29984",
+      "date": "2026-12-21",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
+    },
+    {
+      "title": "Learning fMRI dictionaries across individual geometries via optimal transport",
+      "url": "https://arxiv.org/abs/2605.20883",
+      "date": "2026-12-21",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
+    },
+    {
       "title": "EEG Microstate Development in Early Childhood Tracks the Spatial Reorganization of a Maturing Brain Rhythm",
       "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775182v1?rss=1",
       "date": null,
       "source": "bioRxiv neuroscience",
       "filter": "nih"
+    },
+    {
+      "title": "Fewer seizure generators, no clinical gain: a multicentre test of a two-speed Epileptor network",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.18.26370878v1?rss=1",
+      "date": null,
+      "source": "medRxiv neurology",
+      "filter": "neurology"
     },
     {
       "title": "Comparing dimensions of interoception in epilepsy and functional non-epileptic seizures",
@@ -52,25 +73,172 @@
       "filter": "neurology"
     },
     {
-      "title": "MRI and entorhinal tau PET for three-year risk prediction in preclinical Alzheimer's disease",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.13.26370358v1?rss=1",
-      "date": null,
-      "source": "medRxiv neurology",
-      "filter": "neurology"
+      "title": "Bayesian Physics-Informed Neural Networks in Fire Front Prediction",
+      "url": "https://arxiv.org/abs/2612.30068",
+      "date": "2026-12-21",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
     },
     {
-      "title": "Imaging and clinical features associated with epilepsy in glioblastoma: an exploratory consensus feature-selection analysis",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.11.26370244v1?rss=1",
-      "date": null,
-      "source": "medRxiv neurology",
-      "filter": "neurology"
+      "title": "The Cost of Symmetry: Universality and Hardness for Permutation-Invariant Neural Networks",
+      "url": "https://arxiv.org/abs/2612.30403",
+      "date": "2026-12-21",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
     },
     {
-      "title": "Temporal Irreversibility Improves EEG-Based Characterization of Brain States after Cardiac Arrest",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.11.26369234v1?rss=1",
-      "date": null,
-      "source": "medRxiv neurology",
-      "filter": "neurology"
+      "title": "When to KISS Machine Learning Goodbye? An Experimental Comparison of Alarm-Based Prescriptive Process Monitoring Techniques",
+      "url": "https://arxiv.org/abs/2612.30534",
+      "date": "2026-12-21",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
+    },
+    {
+      "title": "Learning EEG Structure in Its Native Coordinates: Operator-Preconditioned Multi-View Pretraining",
+      "url": "https://arxiv.org/abs/2612.31108",
+      "date": "2026-12-21",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
+    },
+    {
+      "title": "Beyond DeepLOB: Novel Deep Learning Architectures for Mid-Price Prediction of Limit Order Book",
+      "url": "https://arxiv.org/abs/2612.31148",
+      "date": "2026-12-21",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
+    },
+    {
+      "title": "Polynomial-Time Handovers from Strict and Degenerate Saddles to Local Polyak-Lojasiewicz Basins in Deep Learning",
+      "url": "https://arxiv.org/abs/2612.31290",
+      "date": "2026-12-21",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
+    },
+    {
+      "title": "SuperFloat: A Parameter-Aware Numeric Format for Efficient Deep Learning Inference",
+      "url": "https://arxiv.org/abs/2612.29673",
+      "date": "2026-12-21",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
+    },
+    {
+      "title": "A Liquid Neural Network That Learns Expectation and Surprise for Fetal Heart Rate Deceleration Detection and Intrapartum Acidemia Prediction",
+      "url": "https://arxiv.org/abs/2612.29750",
+      "date": "2026-12-21",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
+    },
+    {
+      "title": "Machine Learning-Based Physics-Guided Spectral Fusion for Glacier Detection Using Landsat-8 Imagery",
+      "url": "https://arxiv.org/abs/2612.29946",
+      "date": "2026-12-21",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
+    },
+    {
+      "title": "Symmetry without inverses: sharing a quantum weight in equivariant quantum neural networks",
+      "url": "https://arxiv.org/abs/2612.30114",
+      "date": "2026-12-21",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
+    },
+    {
+      "title": "Echo states, synchronization, and universality for continuous-time recurrent neural networks",
+      "url": "https://arxiv.org/abs/2612.30242",
+      "date": "2026-12-21",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
+    },
+    {
+      "title": "Physics-informed neural networks for Gibbs energy minimization: From single-phase, fixed-feed to multiphase equilibrium",
+      "url": "https://arxiv.org/abs/2612.30632",
+      "date": "2026-12-21",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
+    },
+    {
+      "title": "Low-rank bias, weight decay, and model merging in neural networks",
+      "url": "https://arxiv.org/abs/2502.17340",
+      "date": "2026-12-21",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
+    },
+    {
+      "title": "Solving Max-Cut to Global Optimality via Feasibility-Preserving Graph Neural Networks",
+      "url": "https://arxiv.org/abs/2605.07113",
+      "date": "2026-12-21",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
+    },
+    {
+      "title": "Beyond Accuracy: Robustness, Interpretability and Expressiveness of EEG Foundation Models",
+      "url": "https://arxiv.org/abs/2605.17562",
+      "date": "2026-12-21",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
+    },
+    {
+      "title": "Faithful Interpretations for Mesomorphic Neural Networks via Local Fidelity Regularization",
+      "url": "https://arxiv.org/abs/2606.29951",
+      "date": "2026-12-21",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
+    },
+    {
+      "title": "Hierarchical rank-revealing representation for physics-informed neural networks",
+      "url": "https://arxiv.org/abs/2608.09483",
+      "date": "2026-12-21",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
+    },
+    {
+      "title": "Maximal-update limits of neural networks: Operator representations, sample path regularity and uniform coupling bounds",
+      "url": "https://arxiv.org/abs/2612.28452",
+      "date": "2026-12-21",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
+    },
+    {
+      "title": "How Expressive Are Graph Neural Networks in the Presence of Node Identifiers?",
+      "url": "https://arxiv.org/abs/2601.21882",
+      "date": "2026-12-21",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
+    },
+    {
+      "title": "AMPLIFAI: A Multiphase CT Dataset for Benchmarking Clinical Reasoning in LI-RADS Assessment of Liver Lesions",
+      "url": "https://arxiv.org/abs/2608.14778",
+      "date": "2026-12-21",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
+    },
+    {
+      "title": "MANAS-2: Constrained Reconstruction for EEG Foundation Models",
+      "url": "https://arxiv.org/abs/2609.13717",
+      "date": "2026-12-21",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
+    },
+    {
+      "title": "Homomorphic Federated Learning of Quantum Neural Networks in the Unit-Quaternion Representation",
+      "url": "https://arxiv.org/abs/2609.30581",
+      "date": "2026-12-21",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
+    },
+    {
+      "title": "BrainPFN: Amortized Brain-Behaviour Prediction via Prior-Data Fitted Networks",
+      "url": "https://arxiv.org/abs/2611.06934",
+      "date": "2026-12-21",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
+    },
+    {
+      "title": "The Cost of Nonlinearity in Fault-Tolerant Quantum Neural Networks",
+      "url": "https://arxiv.org/abs/2612.14542",
+      "date": "2026-12-21",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
     },
     {
       "title": "Aging Reshapes Brain Variability Gradients and Their Cognitive-Health Implications in 36,861 Adults",
@@ -85,180 +253,20 @@
       "date": null,
       "source": "bioRxiv neuroscience",
       "filter": "nih"
-    },
-    {
-      "title": "Transferable hippocampal map-like knowledge representations between abstract and spatial domains",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775131v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "Higher-order information in brain functional connectivity and its association with cognitive state and adolescent development.",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774242v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "Psychedelics flatten the brain's energy landscape",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773331v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "The neural extracellular matrix proteoglycan Brevican links cognitive flexibility and brain structure across human aging",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775113v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "Diffusion MRI Signatures in Subdivisions of the Cingulum Across the AD Risk Continuum",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.775030v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "An organized hippocampal representation of a temporally disjointed experience",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774643v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "Discovery and evaluation of diagnostic and prognostic biomarkers in D178N prion disease",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.17.26370570v1?rss=1",
-      "date": null,
-      "source": "medRxiv neurology",
-      "filter": "neurology"
-    },
-    {
-      "title": "Digital Mobility Measures Detect Progression in Prodromal Parkinson's: Implications for Clinical Trials",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.17.26370047v1?rss=1",
-      "date": null,
-      "source": "medRxiv neurology",
-      "filter": "neurology"
-    },
-    {
-      "title": "Validation of synaptic vesicle glycoprotein 2A imaging as a biomarker for synapse loss in Alzheimer's disease",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.16.26370517v1?rss=1",
-      "date": null,
-      "source": "medRxiv neurology",
-      "filter": "neurology"
-    },
-    {
-      "title": "Frozen Brain Foundation Model Representations of Electroencephalography and 30-Day Mortality After Intracerebral Hemorrhage and Traumatic Brain Injury",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.16.26370692v1?rss=1",
-      "date": null,
-      "source": "medRxiv neurology",
-      "filter": "neurology"
-    },
-    {
-      "title": "Renal function adjusted pTau217 improves diagnostic performance and cost-efficiency for detection of amyloid pathology",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.15.26370568v1?rss=1",
-      "date": null,
-      "source": "medRxiv neurology",
-      "filter": "neurology"
-    },
-    {
-      "title": "Distinct profiles of ghrelin dysregulation in a cross-sectional study of Parkinson's disease, Lewy body dementias, and Alzheimer's disease",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.15.26370151v1?rss=1",
-      "date": null,
-      "source": "medRxiv neurology",
-      "filter": "neurology"
-    },
-    {
-      "title": "Clinical Genetic Testing in Parkinson's Disease: Update from 34,575 PD GENEration Participants",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.14.26370271v1?rss=1",
-      "date": null,
-      "source": "medRxiv neurology",
-      "filter": "neurology"
-    },
-    {
-      "title": "The shape of relief: cluster-free EEG microstates, unlike band power, follow the analgesic course of neuromodulation within single patients",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.14.26370456v1?rss=1",
-      "date": null,
-      "source": "medRxiv neurology",
-      "filter": "neurology"
-    },
-    {
-      "title": "When graphs become maps: Evidence for spatial biases in relational inference",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775198v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "Shared parieto-frontal neural circuitry but distinct neural representations for spatial attention and serial-order retrieval from verbal working memory",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775165v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "Long-lived yet plastic: multiple timescales of synaptic regulation in vivo",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775098v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "One rule to wire them all: head direction rings and grid tori",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775151v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "The trans-synaptic transfer of pathological tau in the mouse retinocollicular pathway is SNAP25-dependent",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775174v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "Proactive neural motor-goal representations in a sequential action selection task",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775135v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "Primary somatosensory cortex and cerebellum play comprehensive yet flexible roles in affective touch",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774782v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "Distinct temporal trajectories of default mode network dynamics over the course of cognitive task performance.",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775127v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "Mechanistic Interpretability for Recurrent Computation: Time-Resolved Circuit Discovery in RNNs",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773303v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "Exogenous attention modulates vergence eye movements without orienting in depth",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.773851v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
     }
   ],
-  "authorItems": [],
+  "authorItems": [
+    {
+      "title": "MRI derived hippocampal asymmetry identifies hippocampal sclerosis in epilepsy surgical specimens.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42676852/",
+      "date": "2026-01-01",
+      "journal": "Brain communications",
+      "source": "PubMed"
+    }
+  ],
   "live": true,
   "errors": [
-    "RSS arXiv cs.LG: HTTP Error 403: Forbidden",
+    "RSS arXiv cs.CV: HTTP Error 403: Forbidden",
     "RSS arXiv q-bio.NC: HTTP Error 403: Forbidden"
   ]
 }
