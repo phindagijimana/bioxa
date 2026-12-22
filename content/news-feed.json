@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T20:00:09Z",
+  "fetchedAt": "2026-12-22T17:47:58Z",
   "itemCount": 36,
   "items": [
     {
@@ -10,32 +10,25 @@
       "filter": "neurology"
     },
     {
-      "title": "Remote Mild Traumatic Brain Injury and Preliminary Findings of Neurodegenerative Biomarkers and Proteomics in MCI",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774912v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "Is It the Brain or the Scanner? Virtual Rescanning Audits AI-Based Autism Diagnosis Across Hospitals",
-      "url": "https://arxiv.org/abs/2612.29984",
-      "date": "2026-12-21",
+      "title": "An Evaluation of the Universal Brain Model on the EEG-FM-Compass Benchmark",
+      "url": "https://arxiv.org/abs/2612.20103",
+      "date": "2026-12-22",
       "source": "arXiv cs.LG",
       "filter": "methods"
     },
     {
-      "title": "Learning fMRI dictionaries across individual geometries via optimal transport",
-      "url": "https://arxiv.org/abs/2605.20883",
-      "date": "2026-12-21",
+      "title": "BrainBench: Benchmarking Large Language Models for Comprehensive EEG Understanding",
+      "url": "https://arxiv.org/abs/2608.04156",
+      "date": "2026-12-22",
       "source": "arXiv cs.LG",
       "filter": "methods"
     },
     {
-      "title": "EEG Microstate Development in Early Childhood Tracks the Spatial Reorganization of a Maturing Brain Rhythm",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775182v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
+      "title": "The Bonn EEG dataset was never designed for epilepsy diagnosis",
+      "url": "https://arxiv.org/abs/2612.15061",
+      "date": "2026-12-22",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
     },
     {
       "title": "Fewer seizure generators, no clinical gain: a multicentre test of a two-speed Epileptor network",
@@ -66,193 +59,200 @@
       "filter": "neurology"
     },
     {
-      "title": "Individualised brain signatures in a FTLD clinical cohort: cognitive relevance and disease progression",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.14.26368977v1?rss=1",
-      "date": null,
-      "source": "medRxiv neurology",
-      "filter": "neurology"
-    },
-    {
-      "title": "Bayesian Physics-Informed Neural Networks in Fire Front Prediction",
-      "url": "https://arxiv.org/abs/2612.30068",
-      "date": "2026-12-21",
+      "title": "ParaGen-Bench: A Benchmark for Neural Network Parameter Generation",
+      "url": "https://arxiv.org/abs/2612.31592",
+      "date": "2026-12-22",
       "source": "arXiv cs.LG",
       "filter": "methods"
     },
     {
-      "title": "The Cost of Symmetry: Universality and Hardness for Permutation-Invariant Neural Networks",
-      "url": "https://arxiv.org/abs/2612.30403",
-      "date": "2026-12-21",
+      "title": "Robust Federated Learning under Byzantine Attacks in Automotive Semantic Segmentation",
+      "url": "https://arxiv.org/abs/2612.31991",
+      "date": "2026-12-22",
       "source": "arXiv cs.LG",
       "filter": "methods"
     },
     {
-      "title": "When to KISS Machine Learning Goodbye? An Experimental Comparison of Alarm-Based Prescriptive Process Monitoring Techniques",
-      "url": "https://arxiv.org/abs/2612.30534",
-      "date": "2026-12-21",
+      "title": "A Concept-Based Interpretability Benchmark for Pathology Foundation Models",
+      "url": "https://arxiv.org/abs/2612.32435",
+      "date": "2026-12-22",
       "source": "arXiv cs.LG",
       "filter": "methods"
     },
     {
-      "title": "Learning EEG Structure in Its Native Coordinates: Operator-Preconditioned Multi-View Pretraining",
-      "url": "https://arxiv.org/abs/2612.31108",
-      "date": "2026-12-21",
+      "title": "Subject Identity as a Shortcut: Rethinking Self-Supervised Pretraining for EEG Foundation Models",
+      "url": "https://arxiv.org/abs/2612.32939",
+      "date": "2026-12-22",
       "source": "arXiv cs.LG",
       "filter": "methods"
     },
     {
-      "title": "Beyond DeepLOB: Novel Deep Learning Architectures for Mid-Price Prediction of Limit Order Book",
-      "url": "https://arxiv.org/abs/2612.31148",
-      "date": "2026-12-21",
+      "title": "Stress testing clinical time-series prediction models under missing data: retained discrimination does not ensure reliable risk probabilities",
+      "url": "https://arxiv.org/abs/2612.32973",
+      "date": "2026-12-22",
       "source": "arXiv cs.LG",
       "filter": "methods"
     },
     {
-      "title": "Polynomial-Time Handovers from Strict and Degenerate Saddles to Local Polyak-Lojasiewicz Basins in Deep Learning",
-      "url": "https://arxiv.org/abs/2612.31290",
-      "date": "2026-12-21",
+      "title": "Change Impact Analysis for Machine Learning Models at Scale",
+      "url": "https://arxiv.org/abs/2612.33523",
+      "date": "2026-12-22",
       "source": "arXiv cs.LG",
       "filter": "methods"
     },
     {
-      "title": "SuperFloat: A Parameter-Aware Numeric Format for Efficient Deep Learning Inference",
-      "url": "https://arxiv.org/abs/2612.29673",
-      "date": "2026-12-21",
+      "title": "Universal Brain Model: scaling a single architecture across recording devices",
+      "url": "https://arxiv.org/abs/2612.34411",
+      "date": "2026-12-22",
       "source": "arXiv cs.LG",
       "filter": "methods"
     },
     {
-      "title": "A Liquid Neural Network That Learns Expectation and Surprise for Fetal Heart Rate Deceleration Detection and Intrapartum Acidemia Prediction",
-      "url": "https://arxiv.org/abs/2612.29750",
-      "date": "2026-12-21",
+      "title": "Multi-Partner Project: SustainML - A Framework for Sustainable Machine Learning",
+      "url": "https://arxiv.org/abs/2612.34433",
+      "date": "2026-12-22",
       "source": "arXiv cs.LG",
       "filter": "methods"
     },
     {
-      "title": "Machine Learning-Based Physics-Guided Spectral Fusion for Glacier Detection Using Landsat-8 Imagery",
-      "url": "https://arxiv.org/abs/2612.29946",
-      "date": "2026-12-21",
+      "title": "When the Population Prior Is the Ceiling: On the Recoverability of Individual Affective Differences in EEG-fNIRS Continuous Emotion Regression under Small-Cohort Data",
+      "url": "https://arxiv.org/abs/2612.35404",
+      "date": "2026-12-22",
       "source": "arXiv cs.LG",
       "filter": "methods"
     },
     {
-      "title": "Symmetry without inverses: sharing a quantum weight in equivariant quantum neural networks",
-      "url": "https://arxiv.org/abs/2612.30114",
-      "date": "2026-12-21",
+      "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
+      "url": "https://arxiv.org/abs/2612.35519",
+      "date": "2026-12-22",
       "source": "arXiv cs.LG",
       "filter": "methods"
     },
     {
-      "title": "Echo states, synchronization, and universality for continuous-time recurrent neural networks",
-      "url": "https://arxiv.org/abs/2612.30242",
-      "date": "2026-12-21",
+      "title": "Indian Sign Language Detection for Real-Time Translation using Machine Learning",
+      "url": "https://arxiv.org/abs/2507.20414",
+      "date": "2026-12-22",
       "source": "arXiv cs.LG",
       "filter": "methods"
     },
     {
-      "title": "Physics-informed neural networks for Gibbs energy minimization: From single-phase, fixed-feed to multiphase equilibrium",
-      "url": "https://arxiv.org/abs/2612.30632",
-      "date": "2026-12-21",
+      "title": "Propose, Refine and Merge: A Cascade for Solar Filament Instance Segmentation",
+      "url": "https://arxiv.org/abs/2612.31520",
+      "date": "2026-12-22",
       "source": "arXiv cs.LG",
       "filter": "methods"
     },
     {
-      "title": "Low-rank bias, weight decay, and model merging in neural networks",
-      "url": "https://arxiv.org/abs/2502.17340",
-      "date": "2026-12-21",
+      "title": "Image-Dependent Calibration Maps for Compound Segmentation Losses",
+      "url": "https://arxiv.org/abs/2612.31541",
+      "date": "2026-12-22",
       "source": "arXiv cs.LG",
       "filter": "methods"
     },
     {
-      "title": "Solving Max-Cut to Global Optimality via Feasibility-Preserving Graph Neural Networks",
-      "url": "https://arxiv.org/abs/2605.07113",
-      "date": "2026-12-21",
+      "title": "Shared errors across segmentation architectures limit the accuracy of automated ejection fraction",
+      "url": "https://arxiv.org/abs/2612.32263",
+      "date": "2026-12-22",
       "source": "arXiv cs.LG",
       "filter": "methods"
     },
     {
-      "title": "Beyond Accuracy: Robustness, Interpretability and Expressiveness of EEG Foundation Models",
-      "url": "https://arxiv.org/abs/2605.17562",
-      "date": "2026-12-21",
+      "title": "Following the Ridge Is Not Enough: Section-Wise Errors of Laplace Approximations in Bayesian Neural Networks",
+      "url": "https://arxiv.org/abs/2612.32597",
+      "date": "2026-12-22",
       "source": "arXiv cs.LG",
       "filter": "methods"
     },
     {
-      "title": "Faithful Interpretations for Mesomorphic Neural Networks via Local Fidelity Regularization",
-      "url": "https://arxiv.org/abs/2606.29951",
-      "date": "2026-12-21",
+      "title": "High-Dimensional Wide-Layer Asymptotics and Error-Driven Spectral Evolution of Hidden-Layer Eigen-Representations in Neural Networks",
+      "url": "https://arxiv.org/abs/2612.33044",
+      "date": "2026-12-22",
       "source": "arXiv cs.LG",
       "filter": "methods"
     },
     {
-      "title": "Hierarchical rank-revealing representation for physics-informed neural networks",
-      "url": "https://arxiv.org/abs/2608.09483",
-      "date": "2026-12-21",
+      "title": "Beyond the Mask: Auditing Open-Vocabulary Segmentation Datasets with Confusable-Concept Margins",
+      "url": "https://arxiv.org/abs/2612.33540",
+      "date": "2026-12-22",
       "source": "arXiv cs.LG",
       "filter": "methods"
     },
     {
-      "title": "Maximal-update limits of neural networks: Operator representations, sample path regularity and uniform coupling bounds",
-      "url": "https://arxiv.org/abs/2612.28452",
-      "date": "2026-12-21",
+      "title": "Generalization Bounds in Geometric Machine Learning with Applications to Active Learning",
+      "url": "https://arxiv.org/abs/2612.33968",
+      "date": "2026-12-22",
       "source": "arXiv cs.LG",
       "filter": "methods"
     },
     {
-      "title": "How Expressive Are Graph Neural Networks in the Presence of Node Identifiers?",
-      "url": "https://arxiv.org/abs/2601.21882",
-      "date": "2026-12-21",
+      "title": "An Area-Time-Efficient Pipelined Design for Binary Neural Networks",
+      "url": "https://arxiv.org/abs/2612.34059",
+      "date": "2026-12-22",
       "source": "arXiv cs.LG",
       "filter": "methods"
     },
     {
-      "title": "AMPLIFAI: A Multiphase CT Dataset for Benchmarking Clinical Reasoning in LI-RADS Assessment of Liver Lesions",
-      "url": "https://arxiv.org/abs/2608.14778",
-      "date": "2026-12-21",
+      "title": "Robust Cross Subject EEG Decoding via Distributional Variance Modeling",
+      "url": "https://arxiv.org/abs/2612.35103",
+      "date": "2026-12-22",
       "source": "arXiv cs.LG",
       "filter": "methods"
     },
     {
-      "title": "MANAS-2: Constrained Reconstruction for EEG Foundation Models",
-      "url": "https://arxiv.org/abs/2609.13717",
-      "date": "2026-12-21",
+      "title": "Interpretable and Sparse Surrogate Biomarker Discovery",
+      "url": "https://arxiv.org/abs/2612.35110",
+      "date": "2026-12-22",
       "source": "arXiv cs.LG",
       "filter": "methods"
     },
     {
-      "title": "Homomorphic Federated Learning of Quantum Neural Networks in the Unit-Quaternion Representation",
-      "url": "https://arxiv.org/abs/2609.30581",
-      "date": "2026-12-21",
+      "title": "From AI/machine learning to governed action: a datadriven microservice-based architecture for cognitive agentic digital twins",
+      "url": "https://arxiv.org/abs/2612.35342",
+      "date": "2026-12-22",
       "source": "arXiv cs.LG",
       "filter": "methods"
     },
     {
-      "title": "BrainPFN: Amortized Brain-Behaviour Prediction via Prior-Data Fitted Networks",
-      "url": "https://arxiv.org/abs/2611.06934",
-      "date": "2026-12-21",
+      "title": "Simultaneous Estimation and Uncertainty Quantification for Physics-Constrained Machine Learning using Variational Inference",
+      "url": "https://arxiv.org/abs/2612.35431",
+      "date": "2026-12-22",
       "source": "arXiv cs.LG",
       "filter": "methods"
     },
     {
-      "title": "The Cost of Nonlinearity in Fault-Tolerant Quantum Neural Networks",
-      "url": "https://arxiv.org/abs/2612.14542",
-      "date": "2026-12-21",
+      "title": "Lecture Notes: Optimization for Machine Learning",
+      "url": "https://arxiv.org/abs/1909.03550",
+      "date": "2026-12-22",
       "source": "arXiv cs.LG",
       "filter": "methods"
     },
     {
-      "title": "Aging Reshapes Brain Variability Gradients and Their Cognitive-Health Implications in 36,861 Adults",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775136v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
+      "title": "A brief note on understanding neural networks as Gaussian processes",
+      "url": "https://arxiv.org/abs/2107.11892",
+      "date": "2026-12-22",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
     },
     {
-      "title": "MEG interference rejection with surface harmonics",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775153v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
+      "title": "Bayesian Sheaf Neural Networks",
+      "url": "https://arxiv.org/abs/2410.09590",
+      "date": "2026-12-22",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
+    },
+    {
+      "title": "A new initialisation to Control Gradients in Sinusoidal Neural network",
+      "url": "https://arxiv.org/abs/2512.06427",
+      "date": "2026-12-22",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
+    },
+    {
+      "title": "Sequential Group Composition: A Window into the Mechanics of Deep Learning",
+      "url": "https://arxiv.org/abs/2602.03655",
+      "date": "2026-12-22",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
     }
   ],
   "authorItems": [
