@@ -1,7 +1,42 @@
 {
-  "fetchedAt": "2026-12-23T17:41:03Z",
+  "fetchedAt": "2026-12-24T17:29:54Z",
   "itemCount": 36,
   "items": [
+    {
+      "title": "An EEG foundation model trained on 250,000 hours of clinical recordings from a single epilepsy center",
+      "url": "https://arxiv.org/abs/2612.38557",
+      "date": "2026-12-24",
+      "source": "arXiv q-bio.NC",
+      "filter": "methods"
+    },
+    {
+      "title": "Shared hippocampal vulnerability across common brain disorders aligns with a lifespan growth axis",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.773976v1?rss=1",
+      "date": null,
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
+    },
+    {
+      "title": "Perilesional EEG spectral exponent tracks persistent sleep-like cortical dynamics in post-acute cortical stroke",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.775979v1?rss=1",
+      "date": null,
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
+    },
+    {
+      "title": "Atherosclerotic Stroke Etiology and Cerebrovascular, Clinical, and Procedural Phenotypes in Patients Selected for Endovascular Therapy",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.22.26371309v1?rss=1",
+      "date": null,
+      "source": "medRxiv neurology",
+      "filter": "neurology"
+    },
+    {
+      "title": "Biometrics-Guided Magnetic EEG Resonance Therapy for Posttraumatic Stress Disorder: A Multicenter Sham-Controlled Randomized Clinical Trial",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.22.26371160v1?rss=1",
+      "date": null,
+      "source": "medRxiv neurology",
+      "filter": "neurology"
+    },
     {
       "title": "Region-Specific PBR06 TSPO PET Signal in Multiple System Atrophy Is Associated with Clinical Severity and Brain Atrophy",
       "url": "https://www.medrxiv.org/content/10.64898/2026.12.22.26371272v1?rss=1",
@@ -29,6 +64,34 @@
       "date": null,
       "source": "medRxiv neurology",
       "filter": "neurology"
+    },
+    {
+      "title": "Adapting Pretrained ASR Models for Brain-to-Text Decoding",
+      "url": "https://arxiv.org/abs/2612.37829",
+      "date": "2026-12-24",
+      "source": "arXiv q-bio.NC",
+      "filter": "methods"
+    },
+    {
+      "title": "Sex- and anesthetic-dependent effects of electroconvulsive seizures during adolescence in male and female rats",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776018v1?rss=1",
+      "date": null,
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
+    },
+    {
+      "title": "Towards reliable spiking neural networks: why trained SNNs do not transfer across temporal resolutions",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.775987v1?rss=1",
+      "date": null,
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
+    },
+    {
+      "title": "Computational modeling of GABAergic inhibition dynamics to autonomously generate epileptic seizures",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.775996v1?rss=1",
+      "date": null,
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
     },
     {
       "title": "Beyond seizure control: Fenfluramine attenuates recurrent seizure-associated apneas without reducing seizure severity in Dravet syndrome mice",
@@ -87,25 +150,18 @@
       "filter": "nih"
     },
     {
-      "title": "Serotonergic modulation of neuropeptide Y neurons in the auditory midbrain",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775293v1?rss=1",
+      "title": "Ultra-long-term subcutaneous electroencephalography reveals abnormal sleep architecture and sleep homeostasis in focal epilepsy",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.23.26371302v1?rss=1",
       "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
+      "source": "medRxiv neurology",
+      "filter": "neurology"
     },
     {
-      "title": "From lesion location to distributed brain organisation in picture-naming deficits",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775539v1?rss=1",
+      "title": "Pre-analytical stability of 131 plasma neurological and inflammatory proteins measured by NULISA: Implications for Multi-Centre Clinical Studies and Clinical Care",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.23.26371108v1?rss=1",
       "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "Dissociation of correlative and causal brain-wide interactions with a multiscale read-write system",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775867v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
+      "source": "medRxiv neurology",
+      "filter": "neurology"
     },
     {
       "title": "Video-based digital measures are more sensitive than clinical ratings for monitoring progression of the bradykinesia complex in early Parkinson's disease",
@@ -171,88 +227,32 @@
       "filter": "neurology"
     },
     {
-      "title": "Validation of synaptic vesicle glycoprotein 2A imaging as a biomarker for synapse loss in Alzheimer's disease",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.16.26370517v1?rss=1",
-      "date": null,
-      "source": "medRxiv neurology",
-      "filter": "neurology"
+      "title": "How minimal is the minimal theory of adaptive perception? Comment on \"On the minimal theory of consciousness implicit in active inference\" by Whyte et al",
+      "url": "https://arxiv.org/abs/2612.37999",
+      "date": "2026-12-24",
+      "source": "arXiv q-bio.NC",
+      "filter": "methods"
     },
     {
-      "title": "Frozen Brain Foundation Model Representations of Electroencephalography and 30-Day Mortality After Intracerebral Hemorrhage and Traumatic Brain Injury",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.16.26370692v1?rss=1",
-      "date": null,
-      "source": "medRxiv neurology",
-      "filter": "neurology"
+      "title": "Assessing consciousness during text processing: Neural correlates of the J-space in large language models",
+      "url": "https://arxiv.org/abs/2612.38943",
+      "date": "2026-12-24",
+      "source": "arXiv q-bio.NC",
+      "filter": "methods"
     },
     {
-      "title": "Pupil size and microsaccade inhibition index listening effort during single-word recognition in noise",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.19.775438v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
+      "title": "Emergence of a minimal world model in model-free agents -- shaped by the body it helps regulate",
+      "url": "https://arxiv.org/abs/2612.37772",
+      "date": "2026-12-24",
+      "source": "arXiv q-bio.NC",
+      "filter": "methods"
     },
     {
-      "title": "Odometry-based navigation dynamically reshapes entorhinal coding",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.19.775469v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "Early life adversity durably disrupts lateralized neuroimmune organization of the mouse nodose ganglia",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775601v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "Lifespan map of human cortical electrophysiological dynamics",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775528v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "Sleep dynamically switches local information processing at human multimodal cortical crossroads",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775649v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "Developmental dyslexia and attention-deficit/hyperactivity disorder in children: cognitive and neuroanatomical mechanisms of co-occurrence",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775605v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "The operation of the Drosophila central complex during inverted locomotion",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775616v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "Functional dual block of Schwann cell PIEZO1 and PIEZO2 desensitizes mechanical pain hypersensitivity",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775591v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "Online integration of associatively activated medial temporal lobe representations supports mediated conditioning in humans",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775564v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "Inhibitory weights creep under symmetric inhibitory STDP in recurrent spiking networks",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.19.775442v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
+      "title": "Compact Spatiotemporal Representations via Summary Tokens for Human Intracranial Recordings",
+      "url": "https://arxiv.org/abs/2612.39699",
+      "date": "2026-12-24",
+      "source": "arXiv q-bio.NC",
+      "filter": "methods"
     }
   ],
   "authorItems": [],
