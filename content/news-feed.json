@@ -1,7 +1,42 @@
 {
-  "fetchedAt": "2026-12-25T17:27:23Z",
+  "fetchedAt": "2026-12-26T16:44:29Z",
   "itemCount": 36,
   "items": [
+    {
+      "title": "Clinically Motivated Frequency Constraints Improve Transformer-Based EEG Classification of Dementia",
+      "url": "https://arxiv.org/abs/2612.40004",
+      "date": "2026-12-26",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
+    },
+    {
+      "title": "Reduced Resting-State Delta Low-gamma Phase-Amplitude Coupling in Epilepsy Patients with High Seizure Frequency Using a Patch-Type EEG Sensor",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.23.26371240v1?rss=1",
+      "date": null,
+      "source": "medRxiv neurology",
+      "filter": "neurology"
+    },
+    {
+      "title": "High-density EEG during imagined and executed vocalization and writing of Chinese strokes and English letters",
+      "url": "https://arxiv.org/abs/2612.40432",
+      "date": "2026-12-26",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
+    },
+    {
+      "title": "Align, Then Adapt: Few-Shot fMRI Visual Reconstruction For New Subjects",
+      "url": "https://arxiv.org/abs/2505.01670",
+      "date": "2026-12-26",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
+    },
+    {
+      "title": "Multi-scale subtyping of autism heterogeneity: Integration of genes, brain networks, and behavior",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.775877v1?rss=1",
+      "date": null,
+      "source": "bioRxiv neuroscience",
+      "filter": "nih"
+    },
     {
       "title": "Shared hippocampal vulnerability across common brain disorders aligns with a lifespan growth axis",
       "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.773976v1?rss=1",
@@ -59,200 +94,165 @@
       "filter": "neurology"
     },
     {
-      "title": "Sex- and anesthetic-dependent effects of electroconvulsive seizures during adolescence in male and female rats",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776018v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
+      "title": "Scaling Laws of Machine Learning Conference Peer Review",
+      "url": "https://arxiv.org/abs/2612.39915",
+      "date": "2026-12-26",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
     },
     {
-      "title": "Towards reliable spiking neural networks: why trained SNNs do not transfer across temporal resolutions",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.775987v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
+      "title": "Interpreting a multi-device brain foundation model with the Jacobian lens",
+      "url": "https://arxiv.org/abs/2612.39959",
+      "date": "2026-12-26",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
     },
     {
-      "title": "Computational modeling of GABAergic inhibition dynamics to autonomously generate epileptic seizures",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.775996v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
+      "title": "Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS",
+      "url": "https://arxiv.org/abs/2612.40160",
+      "date": "2026-12-26",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
     },
     {
-      "title": "Beyond seizure control: Fenfluramine attenuates recurrent seizure-associated apneas without reducing seizure severity in Dravet syndrome mice",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.19.775490v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
+      "title": "Cross-Dataset EEG Independent Component Classification Using Bag-of-Waves Features",
+      "url": "https://arxiv.org/abs/2612.40213",
+      "date": "2026-12-26",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
     },
     {
-      "title": "Inhibitory mechanism for generating hippocampal memory signals in food-caching birds",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775507v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
+      "title": "WithinGRPO: Adaptive Within-View Policy Optimization for Medical Image Segmentation",
+      "url": "https://arxiv.org/abs/2612.40407",
+      "date": "2026-12-26",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
     },
     {
-      "title": "An individualized digital zebrafish brain linking sensory input, neural dynamics, and behavior",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775679v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
+      "title": "Information-based Invariance, Equivariance, and Expressivity for Graph Neural Networks",
+      "url": "https://arxiv.org/abs/2612.41026",
+      "date": "2026-12-26",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
     },
     {
-      "title": "Enhanced outcome-driven bias is a cross-species computational phenotype of autism",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.19.775512v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
+      "title": "cinnamon: A Python Library for Declaring, Checking, and Reusing Configuration Spaces in Machine Learning",
+      "url": "https://arxiv.org/abs/2612.41309",
+      "date": "2026-12-26",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
     },
     {
-      "title": "Data-driven summary statistics and Bayesian model comparison enhance amortized Bayesian inference of whole-brain dynamical network models",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775560v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
+      "title": "PlantTaxa: An Intelligent Context-Aware Plant Disease Diagnosis and Agricultural Advisory Framework Using Deep Learning and Environmental Intelligence",
+      "url": "https://arxiv.org/abs/2612.40773",
+      "date": "2026-12-26",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
     },
     {
-      "title": "Distilling articulatory EMG for EEG-only recognition of spoken and silently articulated words",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775780v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
+      "title": "AHR-MBConv-UNet: Multi-Task Breast Lesion Segmentation and Classification via Adaptive Preprocessing and HRM-GAN Synthesis",
+      "url": "https://arxiv.org/abs/2612.40784",
+      "date": "2026-12-26",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
     },
     {
-      "title": "Depression-associated BLM-s regulates adult hippocampal neurogenesis via coordinating redox, genomic, and mitochondrial homeostasis",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.20.774686v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
+      "title": "DFT-level continuum solvation from small molecules to proteins with an equivariant neural network",
+      "url": "https://arxiv.org/abs/2612.40956",
+      "date": "2026-12-26",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
     },
     {
-      "title": "C-fiber heat pain changes EEG responses to transcranial magnetic stimulation differently in the face, hand, and leg motor cortex",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775615v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
+      "title": "Generalized Machine Learning for Fast Calibration of Agent-Based Epidemic Models",
+      "url": "https://arxiv.org/abs/2509.07013",
+      "date": "2026-12-26",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
     },
     {
-      "title": "Ultra-long-term subcutaneous electroencephalography reveals abnormal sleep architecture and sleep homeostasis in focal epilepsy",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.23.26371302v1?rss=1",
-      "date": null,
-      "source": "medRxiv neurology",
-      "filter": "neurology"
+      "title": "A Generic Machine Learning Framework for Radio Frequency Fingerprinting: A Review",
+      "url": "https://arxiv.org/abs/2510.09775",
+      "date": "2026-12-26",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
     },
     {
-      "title": "Pre-analytical stability of 131 plasma neurological and inflammatory proteins measured by NULISA: Implications for Multi-Centre Clinical Studies and Clinical Care",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.23.26371108v1?rss=1",
-      "date": null,
-      "source": "medRxiv neurology",
-      "filter": "neurology"
+      "title": "Advancing Artificial Neuron Dynamics in Circuit-inspired High-order Neural Networks",
+      "url": "https://arxiv.org/abs/2603.23977",
+      "date": "2026-12-26",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
     },
     {
-      "title": "Video-based digital measures are more sensitive than clinical ratings for monitoring progression of the bradykinesia complex in early Parkinson's disease",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.21.26371109v1?rss=1",
-      "date": null,
-      "source": "medRxiv neurology",
-      "filter": "neurology"
+      "title": "PaRSEN: A Panel-Based Representation Learning Framework for EEG-Based Mild Cognitive Impairment Detection",
+      "url": "https://arxiv.org/abs/2606.25434",
+      "date": "2026-12-26",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
     },
     {
-      "title": "Three-Month Metabolic-Inflammatory Phenotype and Short-Term Vascular Events After Ischemic Stroke: A Landmark Cohort Study with Temporal Validation and Calibration Updating",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.21.26370985v1?rss=1",
-      "date": null,
-      "source": "medRxiv neurology",
-      "filter": "neurology"
+      "title": "The Depth of Neural Plasticity: When Must Neural Networks Change What They Have Learned?",
+      "url": "https://arxiv.org/abs/2607.22748",
+      "date": "2026-12-26",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
     },
     {
-      "title": "Diverging Age-Specific Trends in Ischemic Stroke Incidence: Two Decades of the Population-Based JOINVASC Registry,Brazil",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.18.26370937v1?rss=1",
-      "date": null,
-      "source": "medRxiv neurology",
-      "filter": "neurology"
+      "title": "A Focused Review of Advances in Deep Learning-Based Drug-Target Binding Affinity Prediction",
+      "url": "https://arxiv.org/abs/2608.13797",
+      "date": "2026-12-26",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
     },
     {
-      "title": "Blood Biomarkers in Fatal Familial Insomnia: Longitudinal Analysis and Ultra-sensitive Multiplex Profiling",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.20.26371046v1?rss=1",
-      "date": null,
-      "source": "medRxiv neurology",
-      "filter": "neurology"
+      "title": "Brain-Conditioned Action Policies for Neural Motor Decoding",
+      "url": "https://arxiv.org/abs/2609.34561",
+      "date": "2026-12-26",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
     },
     {
-      "title": "Mapping the role of GAD65-antibodies in temporal lobe epilepsy surgery: a systematic review and multicenter Italian cohort",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.19.26370502v1?rss=1",
-      "date": null,
-      "source": "medRxiv neurology",
-      "filter": "neurology"
+      "title": "BraVista: A Visual Language Framework for Multi-Task EEG Decoding",
+      "url": "https://arxiv.org/abs/2610.09355",
+      "date": "2026-12-26",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
     },
     {
-      "title": "Clinical equipoise, treatment preferences and safety concerns for intravenous glucocorticoid treatment in acute intracerebral hemorrhage: a multicenter survey of healthcare professionals",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.17.26370774v1?rss=1",
-      "date": null,
-      "source": "medRxiv neurology",
-      "filter": "neurology"
+      "title": "State of Mind: Learning and Evaluating World Models of Naturalistic Brain Dynamics",
+      "url": "https://arxiv.org/abs/2611.28508",
+      "date": "2026-12-26",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
     },
     {
-      "title": "Multi-day rhythms coordinate seizure risk across the thalamocortical network",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.20.26370714v1?rss=1",
-      "date": null,
-      "source": "medRxiv neurology",
-      "filter": "neurology"
+      "title": "Evaluating Large-Scale EEG Foundation Models: UBM, MIND-EEG, and OmniEEG on the EEG-FM-Compass Benchmark",
+      "url": "https://arxiv.org/abs/2612.20103",
+      "date": "2026-12-26",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
     },
     {
-      "title": "Discovery and evaluation of diagnostic and prognostic biomarkers in D178N prion disease",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.17.26370570v1?rss=1",
-      "date": null,
-      "source": "medRxiv neurology",
-      "filter": "neurology"
+      "title": "Bayesian Neural Networks: An Introduction and Survey",
+      "url": "https://arxiv.org/abs/2006.12024",
+      "date": "2026-12-26",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
     },
     {
-      "title": "Digital Mobility Measures Detect Progression in Prodromal Parkinson's: Implications for Clinical Trials",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.17.26370047v1?rss=1",
-      "date": null,
-      "source": "medRxiv neurology",
-      "filter": "neurology"
+      "title": "Accurate predictive model of band gap with selected important features based on explainable machine learning",
+      "url": "https://arxiv.org/abs/2503.04492",
+      "date": "2026-12-26",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
     },
     {
-      "title": "Anticipatory gaze control as a principle of active information sampling",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776070v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "Cross-Species Propagation of Aβ-Amyloids Reveals Conformational Adaptation and Distinct Cerebral Deposition Phenotypes",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.775981v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "Increasing overall reward induces confidence - accuracy dissociations in reinforcement learning without biased confidence computations",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776092v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "Striatal cholinergic interneurons hyperpolarize dopaminergic axons through tonic activation of nicotinic receptors",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776124v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "Pupil size and microsaccade inhibition index listening effort during single-word recognition in noise",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.19.775438v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
-    },
-    {
-      "title": "Odometry-based navigation dynamically reshapes entorhinal coding",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.19.775469v1?rss=1",
-      "date": null,
-      "source": "bioRxiv neuroscience",
-      "filter": "nih"
+      "title": "Deep Learning-Based Breast Cancer Detection in Mammography: A Multi-Center Validation Study in Thai Population",
+      "url": "https://arxiv.org/abs/2506.03177",
+      "date": "2026-12-26",
+      "source": "arXiv cs.LG",
+      "filter": "methods"
     }
   ],
   "authorItems": [],
